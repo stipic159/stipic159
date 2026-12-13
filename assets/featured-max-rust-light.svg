@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-label="max-rust flagship project">
+  <defs>
+    <linearGradient id="fmrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <linearGradient id="fmrTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <radialGradient id="fmrGlow" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fmrGlowR" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="fmrClip">
+      <rect x="1" y="1" width="898" height="162" rx="16" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
+    @keyframes pulseFmr {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.8); }
+    }
+    @keyframes wireFlow {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .fmr-dot { transform-box: fill-box; transform-origin: center; animation: pulseFmr 2.1s ease-in-out infinite; }
+    .wire { stroke-dasharray: 4 8; animation: wireFlow 1.8s linear infinite; }
+  ]]></style>
+
+  <g clip-path="url(#fmrClip)">
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrBg)" />
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrGlow)" />
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrGlowR)" />
+    <rect x="0" y="0" width="900" height="3" fill="url(#fmrTop)" />
+
+    <!-- Left Flagship Details -->
+    <rect x="26" y="18" width="218" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <circle class="fmr-dot" cx="39" cy="28" r="3.4" fill="#EA580C" />
+    <text class="mono" x="50" y="31.5" font-size="9.5" font-weight="600" fill="#EA580C" letter-spacing="0.8">FLAGSHIP · NATIVE RUST SDK</text>
+
+    <text class="sans" x="26" y="70" font-size="27" font-weight="800" letter-spacing="-0.6" fill="#0F172A">max-rust</text>
+    <text class="mono" x="158" y="67" font-size="10.5" fill="#64748B">v0.1.0 · 7-crate workspace</text>
+
+    <text class="sans" x="26" y="93" font-size="13.2" font-weight="500" fill="#0F172A">Native binary mobile protocol SDK &amp; Ratatui TUI for MAX</text>
+    <text class="sans" x="26" y="111" font-size="11.8" fill="#475569">Direct TCP+TLS · sans-I/O core · 96B attestation · SQLite &amp; E2EE</text>
+
+    <rect x="26" y="124" width="41" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="46.5" y="138.5" font-size="10" fill="#334155" text-anchor="middle">Rust</text>
+    <rect x="74" y="124" width="60" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="104.0" y="138.5" font-size="10" fill="#334155" text-anchor="middle">TCP+TLS</text>
+    <rect x="141" y="124" width="67" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="174.5" y="138.5" font-size="10" fill="#334155" text-anchor="middle">sans-I/O</text>
+    <rect x="215" y="124" width="86" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="258.0" y="138.5" font-size="10" fill="#334155" text-anchor="middle">192 Opcodes</text>
+    <rect x="308" y="124" width="60" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="338.0" y="138.5" font-size="10" fill="#334155" text-anchor="middle">Ratatui</text>
+    <rect x="375" y="124" width="41" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="395.5" y="138.5" font-size="10" fill="#334155" text-anchor="middle">E2EE</text>
+
+    <!-- Right 7-Crate Architecture Stack -->
+    <rect x="554" y="18" width="320" height="128" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <text class="mono" x="568" y="35" font-size="9.2" font-weight="600" fill="#64748B" letter-spacing="1.0">WORKSPACE ARCHITECTURE</text>
+    <text class="mono" x="860" y="35" font-size="13" fill="#64748B" text-anchor="end">&#x2197;</text>
+
+    <!-- Tier 1 -->
+    <rect x="568" y="45" width="136" height="23" rx="6" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.1" />
+    <text class="mono" x="636" y="60" font-size="9.5" font-weight="600" fill="#0F172A" text-anchor="middle">max-cli (TUI)</text>
+
+    <rect x="714" y="45" width="146" height="23" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text class="mono" x="787" y="60" font-size="9.5" fill="#475569" text-anchor="middle">max-android-ffi</text>
+
+    <line x1="636" y1="68" x2="636" y2="78" stroke="#7C3AED" stroke-width="1.4" class="wire" />
+    <line x1="787" y1="68" x2="787" y2="78" stroke="#0284C7" stroke-width="1.4" class="wire" />
+
+    <!-- Tier 2 -->
+    <rect x="568" y="78" width="292" height="23" rx="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.3" />
+    <text class="mono" x="714" y="93" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">max-client (async SDK · cache · SQLite · E2EE)</text>
+
+    <line x1="614" y1="101" x2="614" y2="111" stroke="#EA580C" stroke-width="1.4" class="wire" />
+    <line x1="714" y1="101" x2="714" y2="111" stroke="#0284C7" stroke-width="1.4" class="wire" />
+    <line x1="814" y1="101" x2="814" y2="111" stroke="#059669" stroke-width="1.4" class="wire" />
+
+    <!-- Tier 3 -->
+    <rect x="568" y="111" width="92" height="23" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.1" />
+    <text class="mono" x="614" y="126" font-size="9.2" font-weight="600" fill="#0F172A" text-anchor="middle">max-core</text>
+
+    <rect x="668" y="111" width="92" height="23" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.1" />
+    <text class="mono" x="714" y="126" font-size="9.2" font-weight="600" fill="#0F172A" text-anchor="middle">max-proto</text>
+
+    <rect x="768" y="111" width="92" height="23" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.1" />
+    <text class="mono" x="814" y="126" font-size="9.2" font-weight="600" fill="#0F172A" text-anchor="middle">tls+integr.</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="162" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+</svg>

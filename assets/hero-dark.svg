@@ -107,8 +107,8 @@
     <!-- Command Bar -->
     <rect x="36" y="208" width="488" height="36" rx="9" fill="#080B12" stroke="#2F3E58" stroke-width="1" />
     <text class="mono" x="52" y="230.5" font-size="12.5" font-weight="700" fill="#38BDF8">$</text>
-    <text class="mono" x="68" y="230.5" font-size="12.5" fill="#94A3B8">cargo build <tspan fill="#F1F5F9">--stack</tspan> rust,ts,vue,tauri <tspan fill="#A78BFA">--craft</tspan></text>
-    <rect class="cursor" x="454" y="218" width="8" height="16" rx="1.5" fill="#F97316" />
+    <text class="mono" x="68" y="230.5" font-size="12.5" fill="#94A3B8">cargo run <tspan fill="#F1F5F9">-p</tspan> max-cli -- tui <tspan fill="#A78BFA"># rust · ts · tauri</tspan></text>
+    <rect class="cursor" x="466" y="218" width="8" height="16" rx="1.5" fill="#F97316" />
 
     <!-- Right Telemetry Viewport -->
     <rect x="552" y="56" width="316" height="188" rx="14" fill="#080B12" stroke="#2F3E58" stroke-width="1" />

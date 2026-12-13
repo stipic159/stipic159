@@ -13,6 +13,16 @@
 #### Избранные проекты
 
 <p align="center">
+  <a href="https://github.com/stipic159/max-rust">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-max-rust-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/featured-max-rust-light.svg" />
+      <img alt="max-rust flagship project" src="./assets/featured-max-rust-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/stipic159/awapi-server">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/awapi-server-dark.svg" />
@@ -30,13 +40,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/stipic159/neomaxz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/neomaxz-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/neomaxz-light.svg" />
-      <img alt="neomaxz" src="./assets/cards/neomaxz-dark.svg" width="48.8%" />
-    </picture>
-  </a>
   <a href="https://github.com/stipic159/fastcupts">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fastcupts-dark.svg" />
@@ -44,9 +47,6 @@
       <img alt="fastcupts" src="./assets/cards/fastcupts-dark.svg" width="48.8%" />
     </picture>
   </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/stipic159/buwashc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/buwashc-dark.svg" />
@@ -54,17 +54,10 @@
       <img alt="buwashc" src="./assets/cards/buwashc-dark.svg" width="48.8%" />
     </picture>
   </a>
-  <a href="https://github.com/stipic159/endoxide">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/endoxide-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/endoxide-light.svg" />
-      <img alt="endoxide" src="./assets/cards/endoxide-dark.svg" width="48.8%" />
-    </picture>
-  </a>
 </p>
 
 <p align="center">
-  Также развиваю <a href="https://github.com/stipic159/awapi-client"><strong>awapi-client</strong></a> (асинхронный Rust SDK для <code>awapi-server</code>) и <a href="https://github.com/stipic159/poplar"><strong>poplar</strong></a> (ванильный Fabric-мод для Minecraft 1.21.11 на Kotlin).
+  Также развиваю <a href="https://github.com/stipic159/awapi-client"><strong>awapi-client</strong></a> (асинхронный Rust SDK), <a href="https://github.com/stipic159/endoxide"><strong>endoxide</strong></a> (экспериментальный WhatsApp Web E2EE клиент на Rust) и <a href="https://github.com/stipic159/poplar"><strong>poplar</strong></a> (ванильный Fabric-мод для Minecraft 1.21.11 на Kotlin).
 </p>
 
 #### Телеметрия
@@ -79,8 +72,8 @@
 
 #### Стек и заметки
 
-- **Системная разработка и сети:** Rust (`tokio`, `axum`, WebSockets, SQLite), self-hosted API-шлюзы и асинхронные SDK.
-- **TypeScript и Web:** headless-библиотеки протоколов, Chromium Manifest V3 расширения, монорепозитории (`pnpm`).
+- **Системная разработка и бинарные протоколы:** Rust (`tokio`, `axum`, `rustls`, `sans-I/O`), сетевые клиенты и self-hosted API-шлюзы ([`max-rust`](https://github.com/stipic159/max-rust), [`awapi-server`](https://github.com/stipic159/awapi-server)).
+- **TypeScript и Web:** протокольные библиотеки, расширения Chromium Manifest V3, монорепозитории (`pnpm`).
 - **Мобильные и десктопные приложения:** Tauri 2 + Vue 3 + нативный Android Media3/ExoPlayer; участвовал в развитии [`aeviww/yandex-music-client`](https://github.com/aeviww/yandex-music-client) (PR #12).
 
 <p align="center">

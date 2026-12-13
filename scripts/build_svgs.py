@@ -191,8 +191,8 @@ def render_hero(mode: str) -> str:
     <!-- Command Bar -->
     <rect x="36" y="208" width="488" height="36" rx="9" fill="{t['inset']}" stroke="{t['border_hi']}" stroke-width="1" />
     <text class="mono" x="52" y="230.5" font-size="12.5" font-weight="700" fill="{t['cyan']}">$</text>
-    <text class="mono" x="68" y="230.5" font-size="12.5" fill="{t['sub']}">cargo build <tspan fill="{t['text']}">--stack</tspan> rust,ts,vue,tauri <tspan fill="{t['violet']}">--craft</tspan></text>
-    <rect class="cursor" x="454" y="218" width="8" height="16" rx="1.5" fill="{t['rust']}" />
+    <text class="mono" x="68" y="230.5" font-size="12.5" fill="{t['sub']}">cargo run <tspan fill="{t['text']}">-p</tspan> max-cli -- tui <tspan fill="{t['violet']}"># rust · ts · tauri</tspan></text>
+    <rect class="cursor" x="466" y="218" width="8" height="16" rx="1.5" fill="{t['rust']}" />
 
     <!-- Right Telemetry Viewport -->
     <rect x="552" y="56" width="316" height="188" rx="14" fill="{t['inset']}" stroke="{t['border_hi']}" stroke-width="1" />
@@ -270,34 +270,6 @@ PROJECTS = [
       <rect x="46" y="24" width="3.5" height="20" rx="1.7" fill="{acc}" opacity="0.8" />''',
     },
     {
-        "slug": "neomaxz",
-        "title": "neomaxz",
-        "badge": "HEADLESS PROTOCOL LIB",
-        "line1": "Standalone TypeScript client for MAX messenger",
-        "line2": "Direct WebSocket & TLS transport inspired by Baileys",
-        "tags": ["TypeScript", "WebSocket", "TLS", "MIT"],
-        "lang": "TypeScript",
-        "accent": "cyan",
-        "icon": '''<polygon points="38,24 48,34 38,44 28,34" fill="none" stroke="{acc}" stroke-width="1.7" stroke-linejoin="round" />
-      <circle cx="38" cy="34" r="3" fill="{acc}" />''',
-    },
-    {
-        "slug": "fastcupts",
-        "title": "fastcupts",
-        "badge": "MANIFEST V3 MONOREPO",
-        "line1": "FASTCUP & FACEIT tournament scout suite",
-        "line2": "Chromium MV3 extension + isolated API proxy backend",
-        "tags": ["TypeScript", "MV3", "pnpm", "FACEIT"],
-        "lang": "TypeScript",
-        "accent": "emerald",
-        "icon": '''<circle cx="38" cy="34" r="9" fill="none" stroke="{acc}" stroke-width="1.7" />
-      <circle cx="38" cy="34" r="2.2" fill="{acc}" />
-      <line x1="38" y1="22" x2="38" y2="27" stroke="{acc}" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="38" y1="41" x2="38" y2="46" stroke="{acc}" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="26" y1="34" x2="31" y2="34" stroke="{acc}" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="45" y1="34" x2="50" y2="34" stroke="{acc}" stroke-width="1.6" stroke-linecap="round" />''',
-    },
-    {
         "slug": "buwashc",
         "title": "buwashc",
         "badge": "TELEGRAM EXTENSION",
@@ -309,19 +281,117 @@ PROJECTS = [
         "icon": '''<polyline points="29,29 35,34 29,39" fill="none" stroke="{acc}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
       <line x1="38" y1="39" x2="47" y2="39" stroke="{acc}" stroke-width="1.9" stroke-linecap="round" />''',
     },
-    {
-        "slug": "endoxide",
-        "title": "endoxide",
-        "badge": "EXPERIMENTAL · E2EE",
-        "line1": "Rust WhatsApp Web Multi-Device client library",
-        "line2": "Built from scratch with async I/O & Signal Protocol",
-        "tags": ["Rust", "Signal", "Async", "WS"],
-        "lang": "Rust",
-        "accent": "rose",
-        "icon": '''<path d="M38 24 L47 27.5 V34.5 C47 39.8 43.1 43.4 38 45 C32.9 43.4 29 39.8 29 34.5 V27.5 Z" fill="none" stroke="{acc}" stroke-width="1.7" stroke-linejoin="round" />
-      <circle cx="38" cy="34.5" r="2.5" fill="{acc}" />''',
-    },
 ]
+
+
+def render_featured_max_rust(mode: str) -> str:
+    t = THEMES[mode]
+    pills_data = ["Rust", "TCP+TLS", "sans-I/O", "192 Opcodes", "Ratatui", "E2EE"]
+    pills = []
+    px = 26
+    for tag in pills_data:
+        pw = int(len(tag) * 6.4 + 16)
+        pills.append(
+            f'<rect x="{px}" y="124" width="{pw}" height="22" rx="6" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1" />'
+            f'<text class="mono" x="{px + pw / 2:.1f}" y="138.5" font-size="10" fill="{t["pill_text"]}" text-anchor="middle">{html.escape(tag)}</text>'
+        )
+        px += pw + 7
+    pills_block = "\n    ".join(pills)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-label="max-rust flagship project">
+  <defs>
+    <linearGradient id="fmrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{t['surface']}" />
+      <stop offset="100%" stop-color="{t['surface2']}" />
+    </linearGradient>
+    <linearGradient id="fmrTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t['rust']}" />
+      <stop offset="50%" stop-color="{t['cyan']}" />
+      <stop offset="100%" stop-color="{t['violet']}" />
+    </linearGradient>
+    <radialGradient id="fmrGlow" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="{t['rust']}" stop-opacity="{t['glow_opacity']}" />
+      <stop offset="100%" stop-color="{t['rust']}" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fmrGlowR" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="{t['cyan']}" stop-opacity="{t['glow_opacity']}" />
+      <stop offset="100%" stop-color="{t['cyan']}" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="fmrClip">
+      <rect x="1" y="1" width="898" height="162" rx="16" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono {{ font-family: {FONT_MONO}; }}
+    .sans {{ font-family: {FONT_SANS}; }}
+    @keyframes pulseFmr {{
+      0%, 100% {{ opacity: 1; transform: scale(1); }}
+      50% {{ opacity: 0.45; transform: scale(0.8); }}
+    }}
+    @keyframes wireFlow {{
+      0% {{ stroke-dashoffset: 24; }}
+      100% {{ stroke-dashoffset: 0; }}
+    }}
+    .fmr-dot {{ transform-box: fill-box; transform-origin: center; animation: pulseFmr 2.1s ease-in-out infinite; }}
+    .wire {{ stroke-dasharray: 4 8; animation: wireFlow 1.8s linear infinite; }}
+  ]]></style>
+
+  <g clip-path="url(#fmrClip)">
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrBg)" />
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrGlow)" />
+    <rect x="0" y="0" width="900" height="164" fill="url(#fmrGlowR)" />
+    <rect x="0" y="0" width="900" height="3" fill="url(#fmrTop)" />
+
+    <!-- Left Flagship Details -->
+    <rect x="26" y="18" width="218" height="20" rx="10" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1" />
+    <circle class="fmr-dot" cx="39" cy="28" r="3.4" fill="{t['rust']}" />
+    <text class="mono" x="50" y="31.5" font-size="9.5" font-weight="600" fill="{t['rust']}" letter-spacing="0.8">FLAGSHIP · NATIVE RUST SDK</text>
+
+    <text class="sans" x="26" y="70" font-size="27" font-weight="800" letter-spacing="-0.6" fill="{t['text']}">max-rust</text>
+    <text class="mono" x="158" y="67" font-size="10.5" fill="{t['muted']}">v0.1.0 · 7-crate workspace</text>
+
+    <text class="sans" x="26" y="93" font-size="13.2" font-weight="500" fill="{t['text']}">Native binary mobile protocol SDK &amp; Ratatui TUI for MAX</text>
+    <text class="sans" x="26" y="111" font-size="11.8" fill="{t['sub']}">Direct TCP+TLS · sans-I/O core · 96B attestation · SQLite &amp; E2EE</text>
+
+    {pills_block}
+
+    <!-- Right 7-Crate Architecture Stack -->
+    <rect x="554" y="18" width="320" height="128" rx="12" fill="{t['inset']}" stroke="{t['border_hi']}" stroke-width="1" />
+    <text class="mono" x="568" y="35" font-size="9.2" font-weight="600" fill="{t['muted']}" letter-spacing="1.0">WORKSPACE ARCHITECTURE</text>
+    <text class="mono" x="860" y="35" font-size="13" fill="{t['muted']}" text-anchor="end">&#x2197;</text>
+
+    <!-- Tier 1 -->
+    <rect x="568" y="45" width="136" height="23" rx="6" fill="{t['surface']}" stroke="{t['violet']}" stroke-width="1.1" />
+    <text class="mono" x="636" y="60" font-size="9.5" font-weight="600" fill="{t['text']}" text-anchor="middle">max-cli (TUI)</text>
+
+    <rect x="714" y="45" width="146" height="23" rx="6" fill="{t['surface']}" stroke="{t['border_hi']}" stroke-width="1" />
+    <text class="mono" x="787" y="60" font-size="9.5" fill="{t['sub']}" text-anchor="middle">max-android-ffi</text>
+
+    <line x1="636" y1="68" x2="636" y2="78" stroke="{t['violet']}" stroke-width="1.4" class="wire" />
+    <line x1="787" y1="68" x2="787" y2="78" stroke="{t['cyan']}" stroke-width="1.4" class="wire" />
+
+    <!-- Tier 2 -->
+    <rect x="568" y="78" width="292" height="23" rx="6" fill="{t['surface']}" stroke="{t['rust']}" stroke-width="1.3" />
+    <text class="mono" x="714" y="93" font-size="9.6" font-weight="700" fill="{t['text']}" text-anchor="middle">max-client (async SDK · cache · SQLite · E2EE)</text>
+
+    <line x1="614" y1="101" x2="614" y2="111" stroke="{t['rust']}" stroke-width="1.4" class="wire" />
+    <line x1="714" y1="101" x2="714" y2="111" stroke="{t['cyan']}" stroke-width="1.4" class="wire" />
+    <line x1="814" y1="101" x2="814" y2="111" stroke="{t['emerald']}" stroke-width="1.4" class="wire" />
+
+    <!-- Tier 3 -->
+    <rect x="568" y="111" width="92" height="23" rx="6" fill="{t['surface']}" stroke="{t['cyan']}" stroke-width="1.1" />
+    <text class="mono" x="614" y="126" font-size="9.2" font-weight="600" fill="{t['text']}" text-anchor="middle">max-core</text>
+
+    <rect x="668" y="111" width="92" height="23" rx="6" fill="{t['surface']}" stroke="{t['cyan']}" stroke-width="1.1" />
+    <text class="mono" x="714" y="126" font-size="9.2" font-weight="600" fill="{t['text']}" text-anchor="middle">max-proto</text>
+
+    <rect x="768" y="111" width="92" height="23" rx="6" fill="{t['surface']}" stroke="{t['emerald']}" stroke-width="1.1" />
+    <text class="mono" x="814" y="126" font-size="9.2" font-weight="600" fill="{t['text']}" text-anchor="middle">tls+integr.</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="162" rx="16" fill="none" stroke="{t['border_hi']}" stroke-width="1.2" />
+</svg>
+'''
 
 
 def render_card(proj: dict, mode: str) -> str:
@@ -440,6 +510,7 @@ def write_and_validate(path: Path, content: str) -> None:
 def main() -> None:
     for mode in ("dark", "light"):
         write_and_validate(ASSETS / f"hero-{mode}.svg", render_hero(mode))
+        write_and_validate(ASSETS / f"featured-max-rust-{mode}.svg", render_featured_max_rust(mode))
         write_and_validate(ASSETS / f"footer-{mode}.svg", render_footer(mode))
         for proj in PROJECTS:
             write_and_validate(CARDS / f"{proj['slug']}-{mode}.svg", render_card(proj, mode))
