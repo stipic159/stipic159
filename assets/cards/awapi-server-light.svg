@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="158" viewBox="0 0 440 158" role="img" aria-label="awapi-server">
+  <defs>
+    <linearGradient id="cbg-awapi-server" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <radialGradient id="cglow-awapi-server" cx="92%" cy="10%" r="52%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-awapi-server">
+      <rect x="1" y="1" width="438" height="156" rx="14" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
+  ]]></style>
+
+  <g clip-path="url(#cclip-awapi-server)">
+    <rect x="0" y="0" width="440" height="158" fill="url(#cbg-awapi-server)" />
+    <rect x="0" y="0" width="440" height="158" fill="url(#cglow-awapi-server)" />
+    <rect x="0" y="0" width="440" height="2.5" fill="#EA580C" opacity="0.75" />
+
+    <!-- Icon Container -->
+    <rect x="20" y="16" width="36" height="36" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <g>
+      <rect x="27" y="25" width="22" height="7" rx="2" fill="none" stroke="#EA580C" stroke-width="1.7" />
+      <rect x="27" y="36" width="22" height="7" rx="2" fill="none" stroke="#EA580C" stroke-width="1.7" />
+      <circle cx="31.5" cy="28.5" r="1.4" fill="#EA580C" />
+      <circle cx="31.5" cy="39.5" r="1.4" fill="#EA580C" />
+      <line x1="36" y1="28.5" x2="45" y2="28.5" stroke="#EA580C" stroke-width="1.5" stroke-linecap="round" />
+      <line x1="36" y1="39.5" x2="45" y2="39.5" stroke="#EA580C" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Title & Micro Badge -->
+    <text class="sans" x="68" y="33" font-size="16.5" font-weight="700" fill="#0F172A">awapi-server</text>
+    <text class="mono" x="68" y="48.5" font-size="9.5" font-weight="600" fill="#EA580C" letter-spacing="0.8">v0.5.1 · SELF-HOSTED GATEWAY</text>
+
+    <!-- External Arrow -->
+    <text class="mono" x="418" y="34" font-size="15" fill="#64748B" text-anchor="end">&#x2197;</text>
+
+    <!-- Description -->
+    <text class="sans" x="20" y="79" font-size="12.5" font-weight="500" fill="#0F172A">Multi-session WhatsApp API gateway in Rust</text>
+    <text class="sans" x="20" y="98" font-size="11.8" fill="#475569">WebSockets, webhooks, resource profiles &amp; OpenAPI</text>
+
+    <!-- Pills -->
+    <rect x="20" y="118" width="42" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="41.0" y="132.5" font-size="10" fill="#334155" text-anchor="middle">Rust</text>
+    <rect x="69" y="118" width="42" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="90.0" y="132.5" font-size="10" fill="#334155" text-anchor="middle">Axum</text>
+    <rect x="118" y="118" width="55" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="145.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">SQLite</text>
+    <rect x="180" y="118" width="29" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="194.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">WS</text>
+
+    <!-- Language Dot -->
+    <circle cx="384.8" cy="129" r="3.6" fill="#EA580C" />
+    <text class="mono" x="420" y="132.5" font-size="10.2" fill="#475569" text-anchor="end">Rust</text>
+  </g>
+
+  <rect x="1" y="1" width="438" height="156" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+</svg>

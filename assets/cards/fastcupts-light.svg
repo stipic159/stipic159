@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="158" viewBox="0 0 440 158" role="img" aria-label="fastcupts">
+  <defs>
+    <linearGradient id="cbg-fastcupts" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <radialGradient id="cglow-fastcupts" cx="92%" cy="10%" r="52%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-fastcupts">
+      <rect x="1" y="1" width="438" height="156" rx="14" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
+  ]]></style>
+
+  <g clip-path="url(#cclip-fastcupts)">
+    <rect x="0" y="0" width="440" height="158" fill="url(#cbg-fastcupts)" />
+    <rect x="0" y="0" width="440" height="158" fill="url(#cglow-fastcupts)" />
+    <rect x="0" y="0" width="440" height="2.5" fill="#059669" opacity="0.75" />
+
+    <!-- Icon Container -->
+    <rect x="20" y="16" width="36" height="36" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <g>
+      <circle cx="38" cy="34" r="9" fill="none" stroke="#059669" stroke-width="1.7" />
+      <circle cx="38" cy="34" r="2.2" fill="#059669" />
+      <line x1="38" y1="22" x2="38" y2="27" stroke="#059669" stroke-width="1.6" stroke-linecap="round" />
+      <line x1="38" y1="41" x2="38" y2="46" stroke="#059669" stroke-width="1.6" stroke-linecap="round" />
+      <line x1="26" y1="34" x2="31" y2="34" stroke="#059669" stroke-width="1.6" stroke-linecap="round" />
+      <line x1="45" y1="34" x2="50" y2="34" stroke="#059669" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+
+    <!-- Title & Micro Badge -->
+    <text class="sans" x="68" y="33" font-size="16.5" font-weight="700" fill="#0F172A">fastcupts</text>
+    <text class="mono" x="68" y="48.5" font-size="9.5" font-weight="600" fill="#059669" letter-spacing="0.8">MANIFEST V3 MONOREPO</text>
+
+    <!-- External Arrow -->
+    <text class="mono" x="418" y="34" font-size="15" fill="#64748B" text-anchor="end">&#x2197;</text>
+
+    <!-- Description -->
+    <text class="sans" x="20" y="79" font-size="12.5" font-weight="500" fill="#0F172A">FASTCUP &amp; FACEIT tournament scout suite</text>
+    <text class="sans" x="20" y="98" font-size="11.8" fill="#475569">Chromium MV3 extension + isolated API proxy backend</text>
+
+    <!-- Pills -->
+    <rect x="20" y="118" width="81" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="60.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">TypeScript</text>
+    <rect x="108" y="118" width="35" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="125.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">MV3</text>
+    <rect x="150" y="118" width="42" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="171.0" y="132.5" font-size="10" fill="#334155" text-anchor="middle">pnpm</text>
+    <rect x="199" y="118" width="55" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="226.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">FACEIT</text>
+
+    <!-- Language Dot -->
+    <circle cx="347.0" cy="129" r="3.6" fill="#059669" />
+    <text class="mono" x="420" y="132.5" font-size="10.2" fill="#475569" text-anchor="end">TypeScript</text>
+  </g>
+
+  <rect x="1" y="1" width="438" height="156" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+</svg>

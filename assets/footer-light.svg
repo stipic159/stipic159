@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-label="stipic159 footer">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="1" y="1" width="898" height="60" rx="12" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    @keyframes sweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(920px); }
+    }
+    .sweeper { animation: sweep 5.2s linear infinite; }
+  ]]></style>
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="900" height="62" fill="url(#fbg)" />
+    <rect class="sweeper" x="0" y="0" width="240" height="2.2" fill="url(#sweepGrad)" />
+    <circle cx="24" cy="31" r="3.5" fill="#7C3AED" />
+    <text class="mono" x="38" y="34.5" font-size="11" fill="#475569">OSS CONTRIBUTION · <tspan fill="#0F172A" font-weight="600">aeviww/yandex-music-client</tspan> (PR #12 merged)</text>
+    <text class="mono" x="876" y="34.5" font-size="10.8" fill="#64748B" text-anchor="end">stipic159 // crafted svgs · 2026</text>
+  </g>
+  <rect x="1" y="1" width="898" height="60" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1" />
+</svg>

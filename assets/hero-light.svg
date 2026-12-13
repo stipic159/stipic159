@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="stipic159 profile banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="60%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="574" y1="0" x2="845" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRust" cx="12%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" />
+    </pattern>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="266" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.08; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes packetFlow {
+      0% { stroke-dashoffset: 48; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes eqA {
+      0%, 100% { transform: scaleY(0.42); }
+      50% { transform: scaleY(1.0); }
+    }
+    @keyframes eqB {
+      0%, 100% { transform: scaleY(0.88); }
+      45% { transform: scaleY(0.32); }
+      75% { transform: scaleY(0.96); }
+    }
+    @keyframes eqC {
+      0%, 100% { transform: scaleY(0.55); }
+      35% { transform: scaleY(1.0); }
+      70% { transform: scaleY(0.28); }
+    }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
+    .flow1 { stroke-dasharray: 6 18; animation: packetFlow 2.4s linear infinite; }
+    .flow2 { stroke-dasharray: 5 19; animation: packetFlow 3.1s linear infinite reverse; }
+    .eq-bar { transform-box: fill-box; transform-origin: 50% 100%; opacity: 0.92; }
+    .eq1 { animation: eqA 1.6s ease-in-out infinite; }
+    .eq2 { animation: eqB 1.9s ease-in-out infinite; }
+    .eq3 { animation: eqC 1.45s ease-in-out infinite; }
+    .eq4 { animation: eqA 2.1s ease-in-out infinite 0.25s; }
+    .eq5 { animation: eqB 1.7s ease-in-out infinite 0.4s; }
+    .eq6 { animation: eqC 2.25s ease-in-out infinite 0.15s; }
+  ]]></style>
+
+  <g clip-path="url(#frameClip)">
+    <rect x="0" y="0" width="900" height="268" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="900" height="268" fill="url(#dotGrid)" opacity="0.7" />
+    <rect x="0" y="0" width="900" height="268" fill="url(#glowViolet)" />
+    <rect x="0" y="0" width="900" height="268" fill="url(#glowRust)" />
+
+    <!-- Top Chrome HUD -->
+    <rect x="0" y="0" width="900" height="38" fill="#FFFFFF" opacity="0.75" />
+    <line x1="0" y1="38" x2="900" y2="38" stroke="#E2E8F0" stroke-width="1" />
+    <circle cx="24" cy="19" r="4.2" fill="#EA580C" opacity="0.85" />
+    <circle cx="39" cy="19" r="4.2" fill="#7C3AED" opacity="0.85" />
+    <circle cx="54" cy="19" r="4.2" fill="#0284C7" opacity="0.85" />
+    <text class="mono" x="72" y="23" font-size="11" fill="#64748B">~/stipic159/profile.sys</text>
+
+    <rect x="614" y="9" width="264" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <circle class="live-dot" cx="628" cy="19" r="3.6" fill="#16A34A" />
+    <text class="mono" x="639" y="22.5" font-size="10" fill="#334155" letter-spacing="0.4">ONLINE · UTC+03 · RUST / TS / TAURI</text>
+
+    <!-- Left Identity Block -->
+    <text class="mono" x="36" y="76" font-size="11" font-weight="600" fill="#EA580C" letter-spacing="1.6">STEPAN // SYSTEMS &amp; PROTOCOL DEV</text>
+
+    <text class="sans" x="34" y="130" font-size="50" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad)">stipic159</text>
+    <rect x="36" y="142" width="112" height="3" rx="1.5" fill="url(#accentLine)" />
+
+    <text class="sans" x="36" y="168" font-size="14.5" font-weight="500" fill="#0F172A">Protocol clients · self-hosted APIs · native mobile &amp; desktop apps</text>
+    <text class="sans" x="36" y="190" font-size="12.5" fill="#475569">сетевые клиенты · self-hosted шлюзы · нативные приложения</text>
+
+    <!-- Command Bar -->
+    <rect x="36" y="208" width="488" height="36" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <text class="mono" x="52" y="230.5" font-size="12.5" font-weight="700" fill="#0284C7">$</text>
+    <text class="mono" x="68" y="230.5" font-size="12.5" fill="#475569">cargo build <tspan fill="#0F172A">--stack</tspan> rust,ts,vue,tauri <tspan fill="#7C3AED">--craft</tspan></text>
+    <rect class="cursor" x="454" y="218" width="8" height="16" rx="1.5" fill="#EA580C" />
+
+    <!-- Right Telemetry Viewport -->
+    <rect x="552" y="56" width="316" height="188" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
+    <text class="mono" x="568" y="75" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.1">SIGNAL × AUDIO</text>
+    <text class="mono" x="852" y="75" font-size="9.5" fill="#0284C7" text-anchor="end">WS · TLS · MEDIA3</text>
+    <line x1="564" y1="84" x2="856" y2="84" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Protocol Node Topology -->
+    <path d="M 594 126 C 626 98, 646 98, 676 112" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+    <path d="M 676 112 C 708 126, 720 144, 752 136" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+    <path d="M 752 136 C 784 128, 798 106, 828 116" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+    <path d="M 594 126 C 655 154, 765 154, 828 116" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 4" />
+
+    <path class="flow1" d="M 594 126 C 626 98, 646 98, 676 112 C 708 126, 720 144, 752 136 C 784 128, 798 106, 828 116" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" />
+    <path class="flow2" d="M 594 126 C 655 154, 765 154, 828 116" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linecap="round" />
+
+    <g>
+      <circle cx="594" cy="126" r="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5" />
+      <text class="mono" x="594" y="129.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">WS</text>
+
+      <circle cx="676" cy="112" r="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
+      <text class="mono" x="676" y="115.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">TLS</text>
+
+      <circle cx="752" cy="136" r="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" />
+      <text class="mono" x="752" y="139.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">API</text>
+
+      <circle cx="828" cy="116" r="14" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
+      <text class="mono" x="828" y="119.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">APP</text>
+    </g>
+
+    <line x1="564" y1="162" x2="856" y2="162" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Animated Mashiro Equalizer -->
+    <g>
+      <rect class="eq-bar eq1" x="574.0" y="204" width="6.5" height="16" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq2" x="587.5" y="192" width="6.5" height="28" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq3" x="601.0" y="200" width="6.5" height="20" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq4" x="614.5" y="182" width="6.5" height="38" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq5" x="628.0" y="190" width="6.5" height="30" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq6" x="641.5" y="176" width="6.5" height="44" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq1" x="655.0" y="196" width="6.5" height="24" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq2" x="668.5" y="180" width="6.5" height="40" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq3" x="682.0" y="186" width="6.5" height="34" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq4" x="695.5" y="174" width="6.5" height="46" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq5" x="709.0" y="194" width="6.5" height="26" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq6" x="722.5" y="184" width="6.5" height="36" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq1" x="736.0" y="178" width="6.5" height="42" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq2" x="749.5" y="198" width="6.5" height="22" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq3" x="763.0" y="188" width="6.5" height="32" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq4" x="776.5" y="182" width="6.5" height="38" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq5" x="790.0" y="200" width="6.5" height="20" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq6" x="803.5" y="192" width="6.5" height="28" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq1" x="817.0" y="202" width="6.5" height="18" rx="3.2" fill="url(#eqGrad)" />
+      <rect class="eq-bar eq2" x="830.5" y="206" width="6.5" height="14" rx="3.2" fill="url(#eqGrad)" />
+    </g>
+    <text class="mono" x="568" y="236" font-size="8.8" fill="#64748B" letter-spacing="1.0">SPECTRUM // 48kHz</text>
+    <text class="mono" x="852" y="236" font-size="8.8" fill="#64748B" text-anchor="end">ZERO-TEMPLATE UI</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="266" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+</svg>
