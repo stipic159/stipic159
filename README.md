@@ -74,7 +74,7 @@
 
 - **Systems & Binary Protocols:** Rust (`tokio`, `axum`, `rustls`, `sans-I/O`), reverse-engineered messaging clients & self-hosted gateways ([`max-rust`](https://github.com/stipic159/max-rust), [`awapi-server`](https://github.com/stipic159/awapi-server)).
 - **TypeScript & Web:** protocol libraries, Chromium Manifest V3 extensions, monorepos (`pnpm`).
-- **Mobile & Desktop:** Tauri 2 + Vue 3 + native Android Media3/ExoPlayer; contributed fixes to [`aeviww/yandex-music-client`](https://github.com/aeviww/yandex-music-client) (PR #12).
+- **Mobile & Desktop:** Tauri 2 + Vue 3 + native Android Media3/ExoPlayer; contributed fixes to [`aeviww/yandex-music-client`](https://github.com/aeviww/yandex-music-client).
 
 <p align="center">
   <picture>
