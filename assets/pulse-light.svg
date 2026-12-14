@@ -1,69 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-label="stipic159 live telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="198" viewBox="0 0 900 198" role="img">
+  <title>Languages by code size · Recent pushes</title>
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F8FAFC" />
+    <linearGradient id="signal">
+      <stop stop-color="#BA460B"/><stop offset=".48" stop-color="#7042CA"/><stop offset="1" stop-color="#006B94"/>
     </linearGradient>
-    <radialGradient id="pglow" cx="90%" cy="15%" r="48%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    <radialGradient id="light" cx="85%" cy="48%" r="57%">
+      <stop stop-color="#006B94" stop-opacity=".13"/><stop offset="1" stop-color="#006B94" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="pclip">
-      <rect x="1" y="1" width="898" height="176" rx="14" />
-    </clipPath>
-    <clipPath id="barClip">
-      <rect x="26.0" y="46.0" width="414.0" height="10.0" rx="5" />
-    </clipPath>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#7A8BA5" opacity=".28"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="898" height="196" rx="16"/></clipPath>
   </defs>
-  <style><![CDATA[
-    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
-    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.8); }
+  <style>
+    .compact { display: none }
+    @media (max-width: 567px) {
+      .wide { display: none }
+      .compact { display: inline }
     }
-    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
-  ]]></style>
-
-  <g clip-path="url(#pclip)">
-    <rect x="0" y="0" width="900" height="178" fill="url(#pbg)" />
-    <rect x="0" y="0" width="900" height="178" fill="url(#pglow)" />
-
-    <!-- Left Panel: Languages -->
-    <text class="mono" x="26" y="30" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.2">LANGUAGE DISTRIBUTION</text>
-    <rect x="26.0" y="46.0" width="414.0" height="10.0" rx="5" fill="#F1F5F9" />
-    <g clip-path="url(#barClip)">
-      <rect x="26.00" y="46.0" width="193.70" height="10.0" fill="#F97316" />
-      <rect x="219.70" y="46.0" width="73.64" height="10.0" fill="#42B883" />
-      <rect x="293.34" y="46.0" width="72.90" height="10.0" fill="#FACC15" />
-      <rect x="366.24" y="46.0" width="43.10" height="10.0" fill="#38BDF8" />
-      <rect x="409.34" y="46.0" width="18.11" height="10.0" fill="#EC4899" />
-      <rect x="427.45" y="46.0" width="12.55" height="10.0" fill="#FB7185" />
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    <rect width="100%" height="100%" fill="url(#light)"/>
+    <text x="24" y="37" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#101B32">Languages by code size</text>
+    <rect x="24.00" y="55" width="180.13" height="10" fill="#F97316"/>
+    <circle cx="29" cy="89" r="5" fill="#F97316"/>
+    <text x="42" y="94" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Rust</text>
+    <text x="214" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">44.8%</text>
+    <rect x="204.13" y="55" width="68.48" height="10" fill="#42B883"/>
+    <circle cx="239" cy="89" r="5" fill="#42B883"/>
+    <text x="252" y="94" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Vue</text>
+    <text x="424" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">17.0%</text>
+    <rect x="272.61" y="55" width="67.80" height="10" fill="#FACC15"/>
+    <circle cx="29" cy="121" r="5" fill="#FACC15"/>
+    <text x="42" y="126" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">JavaScript</text>
+    <text x="214" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">16.9%</text>
+    <rect x="340.41" y="55" width="40.08" height="10" fill="#38BDF8"/>
+    <circle cx="239" cy="121" r="5" fill="#38BDF8"/>
+    <text x="252" y="126" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">TypeScript</text>
+    <text x="424" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">10.0%</text>
+    <rect x="380.49" y="55" width="16.84" height="10" fill="#EC4899"/>
+    <circle cx="29" cy="153" r="5" fill="#EC4899"/>
+    <text x="42" y="158" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">CSS</text>
+    <text x="214" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">4.2%</text>
+    <rect x="397.33" y="55" width="28.67" height="10" fill="#94A3B8"/>
+    <circle cx="239" cy="153" r="5" fill="#94A3B8"/>
+    <text x="252" y="158" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Other</text>
+    <text x="424" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">7.1%</text>
+    <path d="M450 20V178" stroke="#C7D3E5"/>
+    <g transform="translate(450 0)">
+    <text x="24" y="37" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#101B32">Recent pushes</text>
+    <text x="426" y="36" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">2026-12-14</text>
+    <circle cx="30" cy="74" r="4" fill="#006B94"/>
+    <text x="46" y="80" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">max-rust</text>
+    <text x="426" y="80" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
+    <circle cx="30" cy="112" r="4" fill="#006B94"/>
+    <text x="46" y="118" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">buwashc</text>
+    <text x="426" y="118" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
+    <circle cx="30" cy="150" r="4" fill="#006B94"/>
+    <text x="46" y="156" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">endoxide</text>
+    <text x="426" y="156" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
     </g>
-
-    <circle cx="30" cy="74.5" r="4" fill="#F97316" /><text class="sans" x="41" y="78" font-size="11.5" font-weight="500" fill="#0F172A">Rust</text><text class="mono" x="214" y="78" font-size="10.5" fill="#475569" text-anchor="end">44.8%</text>
-    <circle cx="240" cy="74.5" r="4" fill="#42B883" /><text class="sans" x="251" y="78" font-size="11.5" font-weight="500" fill="#0F172A">Vue</text><text class="mono" x="424" y="78" font-size="10.5" fill="#475569" text-anchor="end">17.0%</text>
-    <circle cx="30" cy="98.5" r="4" fill="#FACC15" /><text class="sans" x="41" y="102" font-size="11.5" font-weight="500" fill="#0F172A">JavaScript</text><text class="mono" x="214" y="102" font-size="10.5" fill="#475569" text-anchor="end">16.9%</text>
-    <circle cx="240" cy="98.5" r="4" fill="#38BDF8" /><text class="sans" x="251" y="102" font-size="11.5" font-weight="500" fill="#0F172A">TypeScript</text><text class="mono" x="424" y="102" font-size="10.5" fill="#475569" text-anchor="end">10.0%</text>
-    <circle cx="30" cy="122.5" r="4" fill="#EC4899" /><text class="sans" x="41" y="126" font-size="11.5" font-weight="500" fill="#0F172A">CSS</text><text class="mono" x="214" y="126" font-size="10.5" fill="#475569" text-anchor="end">4.2%</text>
-    <circle cx="240" cy="122.5" r="4" fill="#FB7185" /><text class="sans" x="251" y="126" font-size="11.5" font-weight="500" fill="#0F172A">HTML</text><text class="mono" x="424" y="126" font-size="10.5" fill="#475569" text-anchor="end">2.9%</text>
-
-    <text class="mono" x="26" y="156" font-size="10" fill="#64748B">10 original repos · 3 stars · synced via GitHub Actions</text>
-
-    <!-- Divider -->
-    <line x1="464" y1="22" x2="464" y2="156" stroke="#E2E8F0" stroke-width="1" />
-
-    <!-- Right Panel: Recent -->
-    <text class="mono" x="488" y="30" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.2">RECENTLY UPDATED</text>
-    <circle class="live-dot" cx="838" cy="26.5" r="3.5" fill="#16A34A" />
-    <text class="mono" x="874" y="30" font-size="10" font-weight="600" fill="#16A34A" text-anchor="end">LIVE</text>
-
-    <rect x="488" y="45" width="386" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" /><circle cx="501" cy="57" r="3.6" fill="#F97316" /><text class="sans" x="513" y="60.5" font-size="12" font-weight="600" fill="#0F172A">max-rust</text><text class="mono" x="862" y="60.5" font-size="10.2" fill="#475569" text-anchor="end">Rust · 2026-12-13</text>
-    <rect x="488" y="75" width="386" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" /><circle cx="501" cy="87" r="3.6" fill="#38BDF8" /><text class="sans" x="513" y="90.5" font-size="12" font-weight="600" fill="#0F172A">buwashc</text><text class="mono" x="862" y="90.5" font-size="10.2" fill="#475569" text-anchor="end">TypeScript · 2026-12-13</text>
-    <rect x="488" y="105" width="386" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" /><circle cx="501" cy="117" r="3.6" fill="#F97316" /><text class="sans" x="513" y="120.5" font-size="12" font-weight="600" fill="#0F172A">endoxide</text><text class="mono" x="862" y="120.5" font-size="10.2" fill="#475569" text-anchor="end">Rust · 2026-12-13</text>
-
-    <text class="mono" x="488" y="156" font-size="10" fill="#64748B">LAST SYNC · 2026-12-13 14:54 UTC</text>
   </g>
-
-  <rect x="1" y="1" width="898" height="176" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="196" rx="16" fill="none" stroke="#C7D3E5" stroke-width="1.5"/>
 </svg>

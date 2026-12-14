@@ -2,84 +2,78 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="stipic159 profile banner" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="stipic159 · Степан · Rust, TypeScript, Tauri" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>Русская версия</strong> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Email</a>
+  <a href="./README.md">English</a> · <strong>Русский</strong> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Почта</a>
 </p>
 
-#### Избранные проекты
+Привет, я **Степан**. Мне интересно, как мессенджеры обмениваются данными. Разбираю их сетевые протоколы, пишу на Rust библиотеки и API-шлюзы. Ещё делаю приложения для терминала и Android.
+
+## Избранные проекты
 
 <p align="center">
-  <a href="https://github.com/stipic159/max-rust">
-    <picture>
+  <a href="https://github.com/stipic159/max-rust"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-max-rust-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/featured-max-rust-light.svg" />
-      <img alt="max-rust flagship project" src="./assets/featured-max-rust-dark.svg" width="100%" />
-    </picture>
-  </a>
+      <img alt="max-rust · SDK и терминальный клиент для MAX" src="./assets/featured-max-rust-dark.svg" width="100%" />
+    </picture></a>
 </p>
 
+**[max-rust](https://github.com/stipic159/max-rust)** — неофициальный SDK для MAX. Через него можно читать чаты и отправлять сообщения из своего приложения или прямо из терминала. Ядро протокола отделено от сетевого кода, поэтому его можно использовать со своим транспортом.
+
+[Быстрый старт](https://github.com/stipic159/max-rust/blob/main/docs/README.md#быстрый-старт-за-60-секунд) · [Примеры на Rust](https://github.com/stipic159/max-rust/tree/main/crates/max-client/examples) · [Архитектура](https://github.com/stipic159/max-rust/blob/main/docs/architecture.md)
+
 <p align="center">
-  <a href="https://github.com/stipic159/awapi-server">
-    <picture>
+  <a href="https://github.com/stipic159/awapi-server"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/awapi-server-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cards/awapi-server-light.svg" />
       <img alt="awapi-server" src="./assets/cards/awapi-server-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  <a href="https://github.com/stipic159/mashiro-android">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/stipic159/mashiro-android"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mashiro-android-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cards/mashiro-android-light.svg" />
       <img alt="mashiro-android" src="./assets/cards/mashiro-android-dark.svg" width="48.8%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
+- **[awapi-server](https://github.com/stipic159/awapi-server)** — шлюз для нескольких аккаунтов WhatsApp. События приходят по WebSocket или через вебхуки. Для интеграции на Rust есть **[awapi-client](https://github.com/stipic159/awapi-client)**.
+- **[mashiro-android](https://github.com/stipic159/mashiro-android)** — неофициальный клиент Яндекс Музыки для Android. Поддерживает фоновое воспроизведение и передачу треков с компьютера по Wi-Fi.
+
 <p align="center">
-  <a href="https://github.com/stipic159/fastcupts">
-    <picture>
+  <a href="https://github.com/stipic159/fastcupts"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fastcupts-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cards/fastcupts-light.svg" />
       <img alt="fastcupts" src="./assets/cards/fastcupts-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  <a href="https://github.com/stipic159/buwashc">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/stipic159/buwashc"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/buwashc-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cards/buwashc-light.svg" />
       <img alt="buwashc" src="./assets/cards/buwashc-dark.svg" width="48.8%" />
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
-<p align="center">
-  Также развиваю <a href="https://github.com/stipic159/awapi-client"><strong>awapi-client</strong></a> (асинхронный Rust SDK), <a href="https://github.com/stipic159/endoxide"><strong>endoxide</strong></a> (экспериментальный WhatsApp Web E2EE клиент на Rust) и <a href="https://github.com/stipic159/poplar"><strong>poplar</strong></a> (ванильный Fabric-мод для Minecraft 1.21.11 на Kotlin).
-</p>
+- **[fastcupts](https://github.com/stipic159/fastcupts)** — расширение для Chromium, которое показывает данные FACEIT об игроках турниров FASTCUP.
+- **[buwashc](https://github.com/stipic159/buwashc)** — короткие команды для личного аккаунта Telegram. Например, `/p текст` печатает сообщение по одной букве.
 
-#### Телеметрия
+## Ещё из open source
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-light.svg" />
-    <img alt="stipic159 telemetry" src="./assets/pulse-dark.svg" width="100%" />
-  </picture>
-</p>
+Мой эксперимент с протоколом WhatsApp Web — **[endoxide](https://github.com/stipic159/endoxide)**. Это библиотека на Rust с поддержкой нескольких устройств. Для Minecraft я сделал **[poplar](https://github.com/stipic159/poplar)** — мод для Fabric, который добавляет тополиные рощи и новый набор древесины.
 
-#### Стек и заметки
+В [десктопном клиенте Яндекс Музыки](https://github.com/aeviww/yandex-music-client/pulls?q=is%3Apr+author%3Astipic159+is%3Amerged) я работал над «Моей волной», настройкой навигации и страницами концертов.
 
-- **Системная разработка и бинарные протоколы:** Rust (`tokio`, `axum`, `rustls`, `sans-I/O`), сетевые клиенты и self-hosted API-шлюзы ([`max-rust`](https://github.com/stipic159/max-rust), [`awapi-server`](https://github.com/stipic159/awapi-server)).
-- **TypeScript и Web:** протокольные библиотеки, расширения Chromium Manifest V3, монорепозитории (`pnpm`).
-- **Мобильные и десктопные приложения:** Tauri 2 + Vue 3 + нативный Android Media3/ExoPlayer; участвовал в развитии [`aeviww/yandex-music-client`](https://github.com/aeviww/yandex-music-client) (PR #12).
+## Публичные репозитории
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="stipic159 footer" src="./assets/footer-dark.svg" width="100%" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/pulse-ru-mobile-dark.svg" />
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/pulse-ru-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-ru-light.svg" />
+    <img alt="Распределение языков по объёму кода и даты последних изменений" src="./assets/pulse-ru-dark.svg" width="100%" />
   </picture>
 </p>
+
+Статистика обновляется ежедневно. Форки и репозиторий профиля исключены.

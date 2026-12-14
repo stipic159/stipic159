@@ -1,54 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="158" viewBox="0 0 440 158" role="img" aria-label="buwashc">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="122" viewBox="0 0 440 122" role="img">
+  <title>buwashc · TypeScript · GramJS</title>
   <defs>
-    <linearGradient id="cbg-buwashc" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F8FAFC" />
+    <linearGradient id="signal">
+      <stop stop-color="#BA460B"/><stop offset=".48" stop-color="#7042CA"/><stop offset="1" stop-color="#006B94"/>
     </linearGradient>
-    <radialGradient id="cglow-buwashc" cx="92%" cy="10%" r="52%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    <radialGradient id="light" cx="85%" cy="48%" r="57%">
+      <stop stop-color="#215BBE" stop-opacity=".13"/><stop offset="1" stop-color="#215BBE" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="cclip-buwashc">
-      <rect x="1" y="1" width="438" height="156" rx="14" />
-    </clipPath>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#7A8BA5" opacity=".28"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="438" height="120" rx="16"/></clipPath>
   </defs>
-  <style><![CDATA[
-    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
-    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
-  ]]></style>
-
-  <g clip-path="url(#cclip-buwashc)">
-    <rect x="0" y="0" width="440" height="158" fill="url(#cbg-buwashc)" />
-    <rect x="0" y="0" width="440" height="158" fill="url(#cglow-buwashc)" />
-    <rect x="0" y="0" width="440" height="2.5" fill="#2563EB" opacity="0.75" />
-
-    <!-- Icon Container -->
-    <rect x="20" y="16" width="36" height="36" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-    <g>
-      <polyline points="29,29 35,34 29,39" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
-      <line x1="38" y1="39" x2="47" y2="39" stroke="#2563EB" stroke-width="1.9" stroke-linecap="round" />
+  <style>
+    .compact { display: none }
+    @media (max-width: 277px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    <rect width="100%" height="100%" fill="url(#light)"/>
+    <rect x="296" width="144" height="122" fill="url(#grid)"/>
+    <rect width="6" height="122" fill="#215BBE"/>
+    <g class="wide">
+    <text x="23" y="55" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="29" font-weight="750" fill="#101B32">buwashc</text>
+    <text x="24" y="90" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="500" fill="#435572">TypeScript · GramJS</text>
+    <g transform="translate(312 21)" color="#215BBE" stroke="currentColor" fill="none"
+       stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 7h60q10 0 10 10v35q0 10-10 10H43L24 75V62h-4Q10 62 10 52V17Q10 7 20 7Z"/>
+      <path d="M30 23l12 12-12 12m21-1h18"/>
     </g>
-
-    <!-- Title & Micro Badge -->
-    <text class="sans" x="68" y="33" font-size="16.5" font-weight="700" fill="#0F172A">buwashc</text>
-    <text class="mono" x="68" y="48.5" font-size="9.5" font-weight="600" fill="#2563EB" letter-spacing="0.8">TELEGRAM EXTENSION</text>
-
-    <!-- External Arrow -->
-    <text class="mono" x="418" y="34" font-size="15" fill="#64748B" text-anchor="end">&#x2197;</text>
-
-    <!-- Description -->
-    <text class="sans" x="20" y="79" font-size="12.5" font-weight="500" fill="#0F172A">Short commands &amp; macros for regular Telegram</text>
-    <text class="sans" x="20" y="98" font-size="11.8" fill="#475569">Lightweight GramJS userbot with i18n &amp; Pino logs</text>
-
-    <!-- Pills -->
-    <rect x="20" y="118" width="81" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="60.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">TypeScript</text>
-    <rect x="108" y="118" width="55" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="135.5" y="132.5" font-size="10" fill="#334155" text-anchor="middle">GramJS</text>
-    <rect x="170" y="118" width="68" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" /><text class="mono" x="204.0" y="132.5" font-size="10" fill="#334155" text-anchor="middle">Telegram</text>
-
-    <!-- Language Dot -->
-    <circle cx="347.0" cy="129" r="3.6" fill="#2563EB" />
-    <text class="mono" x="420" y="132.5" font-size="10.2" fill="#475569" text-anchor="end">TypeScript</text>
+    </g>
+    <g class="compact">
+      <text x="24" y="56" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="37" font-weight="750" fill="#101B32">buwashc</text>
+      <text x="25" y="97" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="28" font-weight="600" fill="#215BBE">TypeScript</text>
+      <path d="M368 79l41-41m-34 0h34v34" stroke="#215BBE" stroke-width="5" fill="none"/>
+    </g>
   </g>
-
-  <rect x="1" y="1" width="438" height="156" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+  <rect x="1" y="1" width="438" height="120" rx="16" fill="none" stroke="#C7D3E5" stroke-width="1.5"/>
 </svg>

@@ -1,172 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="268" viewBox="0 0 900 268" role="img" aria-label="stipic159 profile banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img">
+  <title>stipic159 · Stepan · Rust / TypeScript / Tauri</title>
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#F1F5F9" />
+    <linearGradient id="signal">
+      <stop stop-color="#BA460B"/><stop offset=".48" stop-color="#7042CA"/><stop offset="1" stop-color="#006B94"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="60%" stop-color="#1E293B" />
-      <stop offset="100%" stop-color="#475569" />
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EA580C" />
-      <stop offset="50%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-    <linearGradient id="eqGrad" x1="574" y1="0" x2="845" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7C3AED" />
-      <stop offset="50%" stop-color="#0284C7" />
-      <stop offset="100%" stop-color="#EA580C" />
-    </linearGradient>
-    <radialGradient id="glowViolet" cx="85%" cy="18%" r="45%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    <radialGradient id="light" cx="85%" cy="48%" r="57%">
+      <stop stop-color="#7042CA" stop-opacity=".13"/><stop offset="1" stop-color="#7042CA" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRust" cx="12%" cy="92%" r="42%">
-      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#E2E8F0" />
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#7A8BA5" opacity=".28"/>
     </pattern>
-    <clipPath id="frameClip">
-      <rect x="1" y="1" width="898" height="266" rx="18" />
-    </clipPath>
+    <clipPath id="bounds"><rect x="1" y="1" width="898" height="250" rx="16"/></clipPath>
   </defs>
-
-  <style><![CDATA[
-    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
-    .sans { font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; }
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0.08; }
+  <style>
+    .compact { display: none }
+    @media (max-width: 567px) {
+      .wide { display: none }
+      .compact { display: inline }
     }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.82); }
-    }
-    @keyframes packetFlow {
-      0% { stroke-dashoffset: 48; }
-      100% { stroke-dashoffset: 0; }
-    }
-    @keyframes eqA {
-      0%, 100% { transform: scaleY(0.42); }
-      50% { transform: scaleY(1.0); }
-    }
-    @keyframes eqB {
-      0%, 100% { transform: scaleY(0.88); }
-      45% { transform: scaleY(0.32); }
-      75% { transform: scaleY(0.96); }
-    }
-    @keyframes eqC {
-      0%, 100% { transform: scaleY(0.55); }
-      35% { transform: scaleY(1.0); }
-      70% { transform: scaleY(0.28); }
-    }
-    .cursor { animation: blink 1.15s steps(1, end) infinite; }
-    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
-    .flow1 { stroke-dasharray: 6 18; animation: packetFlow 2.4s linear infinite; }
-    .flow2 { stroke-dasharray: 5 19; animation: packetFlow 3.1s linear infinite reverse; }
-    .eq-bar { transform-box: fill-box; transform-origin: 50% 100%; opacity: 0.92; }
-    .eq1 { animation: eqA 1.6s ease-in-out infinite; }
-    .eq2 { animation: eqB 1.9s ease-in-out infinite; }
-    .eq3 { animation: eqC 1.45s ease-in-out infinite; }
-    .eq4 { animation: eqA 2.1s ease-in-out infinite 0.25s; }
-    .eq5 { animation: eqB 1.7s ease-in-out infinite 0.4s; }
-    .eq6 { animation: eqC 2.25s ease-in-out infinite 0.15s; }
-  ]]></style>
-
-  <g clip-path="url(#frameClip)">
-    <rect x="0" y="0" width="900" height="268" fill="url(#bgGrad)" />
-    <rect x="0" y="0" width="900" height="268" fill="url(#dotGrid)" opacity="0.7" />
-    <rect x="0" y="0" width="900" height="268" fill="url(#glowViolet)" />
-    <rect x="0" y="0" width="900" height="268" fill="url(#glowRust)" />
-
-    <!-- Top Chrome HUD -->
-    <rect x="0" y="0" width="900" height="38" fill="#FFFFFF" opacity="0.75" />
-    <line x1="0" y1="38" x2="900" y2="38" stroke="#E2E8F0" stroke-width="1" />
-    <circle cx="24" cy="19" r="4.2" fill="#EA580C" opacity="0.85" />
-    <circle cx="39" cy="19" r="4.2" fill="#7C3AED" opacity="0.85" />
-    <circle cx="54" cy="19" r="4.2" fill="#0284C7" opacity="0.85" />
-    <text class="mono" x="72" y="23" font-size="11" fill="#64748B">~/stipic159/profile.sys</text>
-
-    <rect x="614" y="9" width="264" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-    <circle class="live-dot" cx="628" cy="19" r="3.6" fill="#16A34A" />
-    <text class="mono" x="639" y="22.5" font-size="10" fill="#334155" letter-spacing="0.4">ONLINE · UTC+03 · RUST / TS / TAURI</text>
-
-    <!-- Left Identity Block -->
-    <text class="mono" x="36" y="76" font-size="11" font-weight="600" fill="#EA580C" letter-spacing="1.6">STEPAN // SYSTEMS &amp; PROTOCOL DEV</text>
-
-    <text class="sans" x="34" y="130" font-size="50" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad)">stipic159</text>
-    <rect x="36" y="142" width="112" height="3" rx="1.5" fill="url(#accentLine)" />
-
-    <text class="sans" x="36" y="168" font-size="14.5" font-weight="500" fill="#0F172A">Protocol clients · self-hosted APIs · native mobile &amp; desktop apps</text>
-    <text class="sans" x="36" y="190" font-size="12.5" fill="#475569">сетевые клиенты · self-hosted шлюзы · нативные приложения</text>
-
-    <!-- Command Bar -->
-    <rect x="36" y="208" width="488" height="36" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-    <text class="mono" x="52" y="230.5" font-size="12.5" font-weight="700" fill="#0284C7">$</text>
-    <text class="mono" x="68" y="230.5" font-size="12.5" fill="#475569">cargo run <tspan fill="#0F172A">-p</tspan> max-cli -- tui <tspan fill="#7C3AED"># rust · ts · tauri</tspan></text>
-    <rect class="cursor" x="466" y="218" width="8" height="16" rx="1.5" fill="#EA580C" />
-
-    <!-- Right Telemetry Viewport -->
-    <rect x="552" y="56" width="316" height="188" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
-    <text class="mono" x="568" y="75" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.1">SIGNAL × AUDIO</text>
-    <text class="mono" x="852" y="75" font-size="9.5" fill="#0284C7" text-anchor="end">WS · TLS · MEDIA3</text>
-    <line x1="564" y1="84" x2="856" y2="84" stroke="#E2E8F0" stroke-width="1" />
-
-    <!-- Protocol Node Topology -->
-    <path d="M 594 126 C 626 98, 646 98, 676 112" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
-    <path d="M 676 112 C 708 126, 720 144, 752 136" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
-    <path d="M 752 136 C 784 128, 798 106, 828 116" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
-    <path d="M 594 126 C 655 154, 765 154, 828 116" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 4" />
-
-    <path class="flow1" d="M 594 126 C 626 98, 646 98, 676 112 C 708 126, 720 144, 752 136 C 784 128, 798 106, 828 116" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" />
-    <path class="flow2" d="M 594 126 C 655 154, 765 154, 828 116" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-linecap="round" />
-
-    <g>
-      <circle cx="594" cy="126" r="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5" />
-      <text class="mono" x="594" y="129.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">WS</text>
-
-      <circle cx="676" cy="112" r="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
-      <text class="mono" x="676" y="115.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">TLS</text>
-
-      <circle cx="752" cy="136" r="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" />
-      <text class="mono" x="752" y="139.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">API</text>
-
-      <circle cx="828" cy="116" r="14" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
-      <text class="mono" x="828" y="119.5" font-size="9" font-weight="700" fill="#0F172A" text-anchor="middle">APP</text>
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    <rect width="100%" height="100%" fill="url(#light)"/>
+    <style>
+      @keyframes beat { 50% { transform: scaleY(.55) } }
+      @keyframes blink { 50% { opacity: .25 } }
+      @media (prefers-reduced-motion: no-preference) {
+        .bar { animation: beat 3s ease-in-out infinite }
+        .cursor { animation: blink 1.8s ease-in-out infinite }
+      }
+    </style>
+    <rect y="44" width="900" height="210" fill="#F8FAFC"/>
+    <rect y="44" width="900" height="210" fill="url(#light)"/>
+    <rect y="44" width="900" height="210" fill="url(#grid)"/>
+    <circle cx="25" cy="22" r="5" fill="#BA460B"/><circle cx="43" cy="22" r="5" fill="#7042CA"/><circle cx="61" cy="22" r="5" fill="#006B94"/>
+    <g class="wide">
+    <text x="86" y="28" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="500" fill="#435572">~/stipic159</text>
+    <text x="874" y="28" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">Rust  /  TypeScript  /  Tauri</text>
     </g>
-
-    <line x1="564" y1="162" x2="856" y2="162" stroke="#E2E8F0" stroke-width="1" />
-
-    <!-- Animated Mashiro Equalizer -->
-    <g>
-      <rect class="eq-bar eq1" x="574.0" y="204" width="6.5" height="16" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq2" x="587.5" y="192" width="6.5" height="28" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq3" x="601.0" y="200" width="6.5" height="20" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq4" x="614.5" y="182" width="6.5" height="38" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq5" x="628.0" y="190" width="6.5" height="30" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq6" x="641.5" y="176" width="6.5" height="44" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq1" x="655.0" y="196" width="6.5" height="24" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq2" x="668.5" y="180" width="6.5" height="40" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq3" x="682.0" y="186" width="6.5" height="34" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq4" x="695.5" y="174" width="6.5" height="46" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq5" x="709.0" y="194" width="6.5" height="26" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq6" x="722.5" y="184" width="6.5" height="36" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq1" x="736.0" y="178" width="6.5" height="42" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq2" x="749.5" y="198" width="6.5" height="22" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq3" x="763.0" y="188" width="6.5" height="32" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq4" x="776.5" y="182" width="6.5" height="38" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq5" x="790.0" y="200" width="6.5" height="20" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq6" x="803.5" y="192" width="6.5" height="28" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq1" x="817.0" y="202" width="6.5" height="18" rx="3.2" fill="url(#eqGrad)" />
-      <rect class="eq-bar eq2" x="830.5" y="206" width="6.5" height="14" rx="3.2" fill="url(#eqGrad)" />
+    <g class="compact">
+      <text x="872" y="31" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="27" font-weight="500" fill="#435572">Rust / TypeScript / Tauri</text>
     </g>
-    <text class="mono" x="568" y="236" font-size="8.8" fill="#64748B" letter-spacing="1.0">SPECTRUM // 48kHz</text>
-    <text class="mono" x="852" y="236" font-size="8.8" fill="#64748B" text-anchor="end">ZERO-TEMPLATE UI</text>
+    <path d="M0 44H900" stroke="#C7D3E5"/>
+    <g class="wide">
+    <text x="34" y="90" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="650" fill="#BA460B">STEPAN  /  СТЕПАН</text>
+    <text x="30" y="161" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="72" font-weight="800" fill="#101B32">stipic159</text>
+    <rect class="cursor" x="360" y="153" width="33" height="8" rx="2" fill="#BA460B"/>
+    <text x="35" y="212" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="19" font-weight="700" fill="#006B94">$</text>
+    <text x="58" y="212" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="19" font-weight="500" fill="#435572">cargo run -p max-cli -- tui</text>
+    </g>
+    <g class="compact">
+      <text x="30" y="119" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="29" font-weight="650" fill="#BA460B">STEPAN / СТЕПАН</text>
+      <text x="26" y="193" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="81" font-weight="800" fill="#101B32">stipic159</text>
+    </g>
+    <linearGradient id="audio" gradientUnits="userSpaceOnUse" x1="440" x2="906" href="#signal"/>
+    <g transform="translate(0 147)" stroke="url(#audio)" stroke-width="4.6" stroke-linecap="round">
+      <path class="bar" style="animation-delay:-0.00s" d="M440.0 -2.2 V2.2"/>
+      <path class="bar" style="animation-delay:-0.17s" d="M447.6 -3.5 V3.5"/>
+      <path class="bar" style="animation-delay:-0.34s" d="M455.2 -5.8 V5.8"/>
+      <path class="bar" style="animation-delay:-0.51s" d="M462.8 -6.8 V6.8"/>
+      <path class="bar" style="animation-delay:-0.68s" d="M470.4 -6.0 V6.0"/>
+      <path class="bar" style="animation-delay:-0.85s" d="M478.0 -4.5 V4.5"/>
+      <path class="bar" style="animation-delay:-1.02s" d="M485.6 -5.9 V5.9"/>
+      <path class="bar" style="animation-delay:-1.19s" d="M493.2 -13.1 V13.1"/>
+      <path class="bar" style="animation-delay:-1.36s" d="M500.8 -18.6 V18.6"/>
+      <path class="bar" style="animation-delay:-1.53s" d="M508.4 -14.7 V14.7"/>
+      <path class="bar" style="animation-delay:-1.70s" d="M516.0 -15.2 V15.2"/>
+      <path class="bar" style="animation-delay:-1.87s" d="M523.6 -28.9 V28.9"/>
+      <path class="bar" style="animation-delay:-2.04s" d="M531.2 -33.5 V33.5"/>
+      <path class="bar" style="animation-delay:-2.21s" d="M538.8 -24.4 V24.4"/>
+      <path class="bar" style="animation-delay:-2.38s" d="M546.4 -27.9 V27.9"/>
+      <path class="bar" style="animation-delay:-2.55s" d="M554.0 -38.5 V38.5"/>
+      <path class="bar" style="animation-delay:-2.72s" d="M561.6 -30.4 V30.4"/>
+      <path class="bar" style="animation-delay:-2.89s" d="M569.2 -19.4 V19.4"/>
+      <path class="bar" style="animation-delay:-3.06s" d="M576.8 -26.1 V26.1"/>
+      <path class="bar" style="animation-delay:-3.23s" d="M584.4 -31.9 V31.9"/>
+      <path class="bar" style="animation-delay:-3.40s" d="M592.0 -21.9 V21.9"/>
+      <path class="bar" style="animation-delay:-3.57s" d="M599.6 -14.6 V14.6"/>
+      <path class="bar" style="animation-delay:-3.74s" d="M607.2 -26.1 V26.1"/>
+      <path class="bar" style="animation-delay:-3.91s" d="M614.8 -38.9 V38.9"/>
+      <path class="bar" style="animation-delay:-4.08s" d="M622.4 -31.9 V31.9"/>
+      <path class="bar" style="animation-delay:-4.25s" d="M630.0 -27.5 V27.5"/>
+      <path class="bar" style="animation-delay:-4.42s" d="M637.6 -49.9 V49.9"/>
+      <path class="bar" style="animation-delay:-4.59s" d="M645.2 -63.7 V63.7"/>
+      <path class="bar" style="animation-delay:-4.76s" d="M652.8 -46.3 V46.3"/>
+      <path class="bar" style="animation-delay:-4.93s" d="M660.4 -47.5 V47.5"/>
+      <path class="bar" style="animation-delay:-5.10s" d="M668.0 -78.2 V78.2"/>
+      <path class="bar" style="animation-delay:-5.27s" d="M675.6 -75.5 V75.5"/>
+      <path class="bar" style="animation-delay:-5.44s" d="M683.2 -44.5 V44.5"/>
+      <path class="bar" style="animation-delay:-5.61s" d="M690.8 -51.0 V51.0"/>
+      <path class="bar" style="animation-delay:-5.78s" d="M698.4 -74.6 V74.6"/>
+      <path class="bar" style="animation-delay:-5.95s" d="M706.0 -57.5 V57.5"/>
+      <path class="bar" style="animation-delay:-6.12s" d="M713.6 -29.7 V29.7"/>
+      <path class="bar" style="animation-delay:-6.29s" d="M721.2 -34.5 V34.5"/>
+      <path class="bar" style="animation-delay:-6.46s" d="M728.8 -43.7 V43.7"/>
+      <path class="bar" style="animation-delay:-6.63s" d="M736.4 -31.3 V31.3"/>
+      <path class="bar" style="animation-delay:-6.80s" d="M744.0 -19.7 V19.7"/>
+      <path class="bar" style="animation-delay:-6.97s" d="M751.6 -25.3 V25.3"/>
+      <path class="bar" style="animation-delay:-7.14s" d="M759.2 -32.9 V32.9"/>
+      <path class="bar" style="animation-delay:-7.31s" d="M766.8 -27.3 V27.3"/>
+      <path class="bar" style="animation-delay:-7.48s" d="M774.4 -26.1 V26.1"/>
+      <path class="bar" style="animation-delay:-7.65s" d="M782.0 -45.7 V45.7"/>
+      <path class="bar" style="animation-delay:-7.82s" d="M789.6 -53.3 V53.3"/>
+      <path class="bar" style="animation-delay:-7.99s" d="M797.2 -33.4 V33.4"/>
+      <path class="bar" style="animation-delay:-8.16s" d="M804.8 -29.7 V29.7"/>
+      <path class="bar" style="animation-delay:-8.33s" d="M812.4 -45.5 V45.5"/>
+      <path class="bar" style="animation-delay:-8.50s" d="M820.0 -38.8 V38.8"/>
+      <path class="bar" style="animation-delay:-8.67s" d="M827.6 -18.6 V18.6"/>
+      <path class="bar" style="animation-delay:-8.84s" d="M835.2 -13.4 V13.4"/>
+      <path class="bar" style="animation-delay:-9.01s" d="M842.8 -14.3 V14.3"/>
+      <path class="bar" style="animation-delay:-9.18s" d="M850.4 -10.9 V10.9"/>
+      <path class="bar" style="animation-delay:-9.35s" d="M858.0 -8.0 V8.0"/>
+      <path class="bar" style="animation-delay:-9.52s" d="M865.6 -6.0 V6.0"/>
+      <path class="bar" style="animation-delay:-9.69s" d="M873.2 -3.4 V3.4"/>
+      <path class="bar" style="animation-delay:-9.86s" d="M880.8 -2.5 V2.5"/>
+      <path class="bar" style="animation-delay:-10.03s" d="M888.4 -4.3 V4.3"/>
+      <path class="bar" style="animation-delay:-10.20s" d="M896.0 -6.0 V6.0"/>
+      <path class="bar" style="animation-delay:-10.37s" d="M903.6 -5.2 V5.2"/>
+      <path class="bar" style="animation-delay:-10.54s" d="M911.2 -2.9 V2.9"/>
+    </g>
   </g>
-
-  <rect x="1" y="1" width="898" height="266" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="250" rx="16" fill="none" stroke="#C7D3E5" stroke-width="1.5"/>
 </svg>
