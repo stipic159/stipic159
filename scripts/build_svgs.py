@@ -196,7 +196,7 @@ def write_svg(name, content):
 
 if __name__ == "__main__":
     for mode, theme in THEMES.items():
-        write_svg(f"hero-{mode}.svg", hero(theme))
-        write_svg(f"featured-max-rust-{mode}.svg", featured(theme))
+        write_svg(f"profile/hero-{mode}.svg", hero(theme))
+        write_svg(f"profile/featured-max-rust-{mode}.svg", featured(theme))
         for slug in PROJECTS:
-            write_svg(f"cards/{slug}-{mode}.svg", card(theme, slug))
+            write_svg(f"profile/cards/{slug}-{mode}.svg", card(theme, slug))

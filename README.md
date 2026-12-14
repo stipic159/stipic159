@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
-    <img alt="stipic159 · Stepan · Rust, TypeScript, Tauri" src="./assets/hero-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile/hero-light.svg" />
+    <img alt="stipic159 · Stepan · Rust, TypeScript, Tauri" src="./assets/profile/hero-dark.svg" width="100%" />
   </picture>
 </p>
 
@@ -15,7 +15,7 @@ Hi, I’m **Stepan**. I like figuring out how messaging apps talk to their serve
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/stipic159/max-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured-max-rust-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/featured-max-rust-light.svg?v=2" /><img alt="max-rust · MAX SDK and terminal client" src="./assets/featured-max-rust-dark.svg?v=2" width="100%" /></picture></a>
+  <a href="https://github.com/stipic159/max-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-max-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/featured-max-rust-light.svg" /><img alt="max-rust · MAX SDK and terminal client" src="./assets/profile/featured-max-rust-dark.svg" width="100%" /></picture></a>
 </p>
 
 **[max-rust](https://github.com/stipic159/max-rust)** is an unofficial SDK for MAX. Read chats and send messages from your own app or from the terminal. The protocol core runs independently of the network layer, so you can plug in your own transport.
@@ -23,16 +23,16 @@ Hi, I’m **Stepan**. I like figuring out how messaging apps talk to their serve
 [Quick start](https://github.com/stipic159/max-rust#60-second-quick-start) · [Rust examples](https://github.com/stipic159/max-rust/tree/main/crates/max-client/examples) · [Architecture](https://github.com/stipic159/max-rust/blob/main/docs/architecture.md)
 
 <p align="center">
-  <a href="https://github.com/stipic159/awapi-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/awapi-server-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/awapi-server-light.svg?v=2" /><img alt="awapi-server" src="./assets/cards/awapi-server-dark.svg?v=2" width="48.8%" /></picture></a>
-  <a href="https://github.com/stipic159/mashiro-android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mashiro-android-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/mashiro-android-light.svg?v=2" /><img alt="mashiro-android" src="./assets/cards/mashiro-android-dark.svg?v=2" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/awapi-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/awapi-server-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/awapi-server-light.svg" /><img alt="awapi-server" src="./assets/profile/cards/awapi-server-dark.svg" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/mashiro-android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/mashiro-android-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/mashiro-android-light.svg" /><img alt="mashiro-android" src="./assets/profile/cards/mashiro-android-dark.svg" width="48.8%" /></picture></a>
 </p>
 
 - **[awapi-server](https://github.com/stipic159/awapi-server)** runs multiple WhatsApp sessions on one server and delivers events over WebSocket or webhooks. Connect from Rust with **[awapi-client](https://github.com/stipic159/awapi-client)**.
 - **[mashiro-android](https://github.com/stipic159/mashiro-android)** is an unofficial Yandex Music client for Android. It plays music in the background and lets you transfer tracks from your computer over Wi-Fi.
 
 <p align="center">
-  <a href="https://github.com/stipic159/fastcupts"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fastcupts-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/fastcupts-light.svg?v=2" /><img alt="fastcupts" src="./assets/cards/fastcupts-dark.svg?v=2" width="48.8%" /></picture></a>
-  <a href="https://github.com/stipic159/buwashc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/buwashc-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/buwashc-light.svg?v=2" /><img alt="buwashc" src="./assets/cards/buwashc-dark.svg?v=2" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/fastcupts"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/fastcupts-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/fastcupts-light.svg" /><img alt="fastcupts" src="./assets/profile/cards/fastcupts-dark.svg" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/buwashc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/buwashc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/buwashc-light.svg" /><img alt="buwashc" src="./assets/profile/cards/buwashc-dark.svg" width="48.8%" /></picture></a>
 </p>
 
 - **[fastcupts](https://github.com/stipic159/fastcupts)** brings FACEIT player data to FASTCUP tournaments through a Chromium extension.
