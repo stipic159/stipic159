@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="stipic159 · Степан · Rust, TypeScript, Tauri" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+    <img alt="stipic159 · Степан · Rust, TypeScript, Tauri" src="./assets/hero-dark.svg?v=2" width="100%" />
   </picture>
 </p>
 
@@ -15,11 +15,7 @@
 ## Избранные проекты
 
 <p align="center">
-  <a href="https://github.com/stipic159/max-rust"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-max-rust-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/featured-max-rust-light.svg" />
-      <img alt="max-rust · SDK и терминальный клиент для MAX" src="./assets/featured-max-rust-dark.svg" width="100%" />
-    </picture></a>
+  <a href="https://github.com/stipic159/max-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/featured-max-rust-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/featured-max-rust-light.svg?v=2" /><img alt="max-rust · SDK и терминальный клиент для MAX" src="./assets/featured-max-rust-dark.svg?v=2" width="100%" /></picture></a>
 </p>
 
 **[max-rust](https://github.com/stipic159/max-rust)** — неофициальный SDK для MAX. Через него можно читать чаты и отправлять сообщения из своего приложения или прямо из терминала. Ядро протокола отделено от сетевого кода, поэтому его можно использовать со своим транспортом.
@@ -27,32 +23,16 @@
 [Быстрый старт](https://github.com/stipic159/max-rust/blob/main/docs/README.md#быстрый-старт-за-60-секунд) · [Примеры на Rust](https://github.com/stipic159/max-rust/tree/main/crates/max-client/examples) · [Архитектура](https://github.com/stipic159/max-rust/blob/main/docs/architecture.md)
 
 <p align="center">
-  <a href="https://github.com/stipic159/awapi-server"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/awapi-server-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/awapi-server-light.svg" />
-      <img alt="awapi-server" src="./assets/cards/awapi-server-dark.svg" width="48.8%" />
-    </picture></a>
-  <a href="https://github.com/stipic159/mashiro-android"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mashiro-android-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/mashiro-android-light.svg" />
-      <img alt="mashiro-android" src="./assets/cards/mashiro-android-dark.svg" width="48.8%" />
-    </picture></a>
+  <a href="https://github.com/stipic159/awapi-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/awapi-server-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/awapi-server-light.svg?v=2" /><img alt="awapi-server" src="./assets/cards/awapi-server-dark.svg?v=2" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/mashiro-android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mashiro-android-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/mashiro-android-light.svg?v=2" /><img alt="mashiro-android" src="./assets/cards/mashiro-android-dark.svg?v=2" width="48.8%" /></picture></a>
 </p>
 
 - **[awapi-server](https://github.com/stipic159/awapi-server)** — шлюз для нескольких аккаунтов WhatsApp. События приходят по WebSocket или через вебхуки. Для интеграции на Rust есть **[awapi-client](https://github.com/stipic159/awapi-client)**.
 - **[mashiro-android](https://github.com/stipic159/mashiro-android)** — неофициальный клиент Яндекс Музыки для Android. Поддерживает фоновое воспроизведение и передачу треков с компьютера по Wi-Fi.
 
 <p align="center">
-  <a href="https://github.com/stipic159/fastcupts"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fastcupts-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/fastcupts-light.svg" />
-      <img alt="fastcupts" src="./assets/cards/fastcupts-dark.svg" width="48.8%" />
-    </picture></a>
-  <a href="https://github.com/stipic159/buwashc"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/buwashc-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cards/buwashc-light.svg" />
-      <img alt="buwashc" src="./assets/cards/buwashc-dark.svg" width="48.8%" />
-    </picture></a>
+  <a href="https://github.com/stipic159/fastcupts"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fastcupts-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/fastcupts-light.svg?v=2" /><img alt="fastcupts" src="./assets/cards/fastcupts-dark.svg?v=2" width="48.8%" /></picture></a>
+  <a href="https://github.com/stipic159/buwashc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/buwashc-dark.svg?v=2" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/buwashc-light.svg?v=2" /><img alt="buwashc" src="./assets/cards/buwashc-dark.svg?v=2" width="48.8%" /></picture></a>
 </p>
 
 - **[fastcupts](https://github.com/stipic159/fastcupts)** — расширение для Chromium, которое показывает данные FACEIT об игроках турниров FASTCUP.
@@ -68,11 +48,14 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/pulse-ru-mobile-dark.svg" />
-    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./assets/pulse-ru-mobile-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-ru-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-ru-light.svg" />
-    <img alt="Распределение языков по объёму кода и даты последних изменений" src="./assets/pulse-ru-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-languages-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-languages-ru-light.svg" />
+    <img alt="Языки по объёму кода" src="./assets/pulse-languages-ru-dark.svg" width="410" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-recent-ru-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-recent-ru-light.svg" />
+    <img alt="Последние изменения" src="./assets/pulse-recent-ru-dark.svg" width="410" />
   </picture>
 </p>
 

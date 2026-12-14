@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="187" viewBox="0 0 450 187" role="img">
+  <title>Последние изменения</title>
+  <defs>
+    <linearGradient id="signal">
+      <stop stop-color="#BA460B"/><stop offset=".48" stop-color="#7042CA"/><stop offset="1" stop-color="#006B94"/>
+    </linearGradient>
+    <radialGradient id="light" cx="85%" cy="48%" r="57%">
+      <stop stop-color="#006B94" stop-opacity=".13"/><stop offset="1" stop-color="#006B94" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#7A8BA5" opacity=".28"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="448" height="185" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .compact { display: none }
+    @media (max-width: 283px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <g clip-path="url(#bounds)">
+    <rect width="100%" height="100%" fill="#FFFFFF"/>
+    <rect width="100%" height="100%" fill="url(#light)"/>
+    <text x="24" y="37" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#101B32">Последние изменения</text>
+    <text x="426" y="36" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">2026-12-14</text>
+    <circle cx="30" cy="74" r="4" fill="#006B94"/>
+    <text x="46" y="80" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">max-rust</text>
+    <text x="426" y="80" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
+    <circle cx="30" cy="112" r="4" fill="#006B94"/>
+    <text x="46" y="118" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">buwashc</text>
+    <text x="426" y="118" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
+    <circle cx="30" cy="150" r="4" fill="#006B94"/>
+    <text x="46" y="156" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#101B32">endoxide</text>
+    <text x="426" y="156" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#435572">2026-12-13</text>
+  </g>
+  <rect x="1" y="1" width="448" height="185" rx="16" fill="none" stroke="#C7D3E5" stroke-width="1.5"/>
+</svg>

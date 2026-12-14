@@ -80,11 +80,11 @@ def collect_telemetry() -> dict:
     }
 
 
-def render_pulse(data, theme, ru, mobile):
+def render_pulse(data, theme, ru):
     t = theme
     languages = "Языки по объёму кода" if ru else "Languages by code size"
     updates = "Последние изменения" if ru else "Recent pushes"
-    width, height = (450, 378) if mobile else (900, 198)
+
     parts = [label(24, 37, languages, 20, t["text"], 700)]
     offset = 24
     for i, (name, percent) in enumerate(data["langs"]):
@@ -102,14 +102,11 @@ def render_pulse(data, theme, ru, mobile):
         ])
         offset += length
 
-    dx, dy = (0, 180) if mobile else (450, 0)
-    divider = "M24 180H426" if mobile else "M450 20V178"
-    parts.extend([
-        f'<path d="{divider}" stroke="{t["border"]}"/>',
-        f'<g transform="translate({dx} {dy})">',
+    lang_panel = frame(t, languages, 450, 187, "\n    ".join(parts))
+    parts = [
         label(24, 37, updates, 20, t["text"], 700),
         label(426, 36, data["date"], 15, t["sub"], mono=True, anchor="end"),
-    ])
+    ]
     for i, (repo, date) in enumerate(data["recent"]):
         y = 80 + 38 * i
         parts.extend([
@@ -117,14 +114,13 @@ def render_pulse(data, theme, ru, mobile):
             label(46, y, repo if len(repo) <= 23 else repo[:22]+"…", 17, t["text"], 600, True),
             label(426, y, date, 16, t["sub"], mono=True, anchor="end"),
         ])
-    parts.append("</g>")
-    return frame(t, f"{languages} · {updates}", width, height, "\n    ".join(parts), "cyan")
+    return lang_panel, frame(t, updates, 450, 187, "\n    ".join(parts), "cyan")
 
 
 if __name__ == "__main__":
     data = collect_telemetry()
     for mode, theme in THEMES.items():
         for locale in ("", "-ru"):
-            for size in ("", "-mobile"):
-                svg = render_pulse(data, theme, bool(locale), bool(size))
-                write_svg(f"pulse{locale}{size}-{mode}.svg", svg)
+            languages, recent = render_pulse(data, theme, bool(locale))
+            write_svg(f"pulse-languages{locale}-{mode}.svg", languages)
+            write_svg(f"pulse-recent{locale}-{mode}.svg", recent)
