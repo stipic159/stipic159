@@ -18,7 +18,9 @@ Hi, I’m **Stepan**. I like figuring out how messaging apps talk to their serve
 
 I founded **[MaxRust Labs](https://github.com/MaxRust-Labs)** to build independent tools for MAX. I’m working on a Rust SDK, a terminal client, and MaxGram for Android. Next up are a Web MAX library, a self-hosted API server, and SDKs for six languages.
 
-[Browse the organization’s repositories](https://github.com/MaxRust-Labs/repositories)
+[Rust SDK](https://github.com/MaxRust-Labs/max-rust) · [Terminal client](https://github.com/MaxRust-Labs/max-cli) · [MaxGram prototype](https://github.com/MaxRust-Labs/max-android) · [Roadmap](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.md)
+
+[Read the SDK architecture](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/architecture.md) or [see how the mock transport handles replies arriving out of order](https://github.com/MaxRust-Labs/max-rust/blob/2cd04e56c5e06cdc297607bb3ef90b3e72f09124/crates/max-client/tests/mock_client.rs#L123-L187), without a MAX account.
 
 ## Other projects
 
@@ -42,7 +44,9 @@ I founded **[MaxRust Labs](https://github.com/MaxRust-Labs)** to build independe
 
 I’m exploring WhatsApp Web’s multi-device protocol in **[endoxide](https://github.com/stipic159/endoxide)**. I also built **[poplar](https://github.com/stipic159/poplar)**, a Fabric mod that adds poplar groves and a new wood set to Minecraft.
 
-I contributed to My Wave, customizable navigation and concert pages in the [aeviww/yandex-music-client desktop app](https://github.com/aeviww/yandex-music-client/pulls?q=is%3Apr+author%3Astipic159+is%3Amerged).
+I contributed to My Wave, customizable navigation and concert pages in the [aeviww/yandex-music-client desktop app](https://github.com/aeviww/yandex-music-client/pulls?q=is%3Apr+author%3Astipic159+is%3Amerged). In [PR #14](https://github.com/aeviww/yandex-music-client/pull/14), merged into `v2`, I added lyric-line search and local music support and fixed an offline startup bug that signed users out.
+
+**[TreeMusic](https://github.com/stipic159/treemusic)** maps connections between artists using Yandex Music data, with two implementations of the same idea.
 
 ## Public repositories
 
