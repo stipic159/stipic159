@@ -18,7 +18,9 @@
 
 Я основал **[MaxRust Labs](https://github.com/MaxRust-Labs)**, где развиваю независимые инструменты для MAX. Сейчас работаю над SDK на Rust, терминальным клиентом и приложением MaxGram для Android. В планах — библиотека для Web MAX, API-сервер для самостоятельного развёртывания и SDK на шести языках.
 
-[Все репозитории организации](https://github.com/MaxRust-Labs/repositories)
+[SDK на Rust](https://github.com/MaxRust-Labs/max-rust) · [Клиент для терминала](https://github.com/MaxRust-Labs/max-cli) · [Прототип MaxGram](https://github.com/MaxRust-Labs/max-android) · [План развития](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.ru.md)
+
+[Архитектура SDK](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/architecture.md) и [тест на ответы, пришедшие в обратном порядке](https://github.com/MaxRust-Labs/max-rust/blob/2cd04e56c5e06cdc297607bb3ef90b3e72f09124/crates/max-client/tests/mock_client.rs#L123-L187). Тест использует транспорт в памяти, поэтому аккаунт MAX не нужен.
 
 ## Другие проекты
 
@@ -42,7 +44,9 @@
 
 Мой эксперимент с протоколом WhatsApp Web — **[endoxide](https://github.com/stipic159/endoxide)**. Это библиотека на Rust с поддержкой нескольких устройств. Для Minecraft я сделал **[poplar](https://github.com/stipic159/poplar)** — мод для Fabric, который добавляет тополиные рощи и новый набор древесины.
 
-В [десктопном клиенте Яндекс Музыки](https://github.com/aeviww/yandex-music-client/pulls?q=is%3Apr+author%3Astipic159+is%3Amerged) я работал над «Моей волной», настройкой навигации и страницами концертов.
+В [десктопном клиенте Яндекс Музыки](https://github.com/aeviww/yandex-music-client/pulls?q=is%3Apr+author%3Astipic159+is%3Amerged) я работал над «Моей волной», настройкой навигации и страницами концертов. В [PR #14](https://github.com/aeviww/yandex-music-client/pull/14), который вошёл в ветку `v2`, я добавил поиск по строке песни и поддержку локальной музыки, а ещё исправил сброс авторизации при запуске без сети.
+
+**[TreeMusic](https://github.com/stipic159/treemusic)** — две реализации одной идеи: интерактивной карты связей между музыкантами по данным Яндекс Музыки.
 
 ## Публичные репозитории
 
