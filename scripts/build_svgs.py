@@ -112,9 +112,9 @@ def hero(t):
 def featured(t):
     nodes = []
     for x, y, w, name, key in [
-        (452, 23, 184, "max-cli", "violet"), (656, 23, 220, "max-android-ffi", "violet"),
-        (452, 79, 424, "max-client", "rust"),
-        (452, 135, 184, "max-core", "cyan"), (656, 135, 220, "max-proto", "cyan"),
+        (452, 23, 184, "Terminal", "violet"), (656, 23, 220, "MaxGram", "violet"),
+        (452, 79, 424, "MaxRust Labs", "rust"),
+        (452, 135, 184, "Rust SDK", "cyan"), (656, 135, 220, "Web MAX · planned", "cyan"),
     ]:
         nodes.append(f'<rect x="{x}" y="{y}" width="{w}" height="36" rx="8" '
                      f'fill="{t["bg"]}" stroke="{t[key]}" stroke-width="1.4"/>')
@@ -123,23 +123,23 @@ def featured(t):
     <rect width="900" height="4" fill="url(#signal)"/>
     <rect x="420" width="480" height="194" fill="url(#grid)"/>
     <g class="wide">
-    {label(28,45,"MAX  /  RUST SDK + TUI",17,t['rust'],700,True)}
-    {label(26,104,"max-rust",48,t['text'],800)}
-    <path d="M264 96l20-20m-18 0h18v18" stroke="{t['rust']}" stroke-width="3" fill="none" stroke-linecap="round"/>
-    {label(29,151,"TCP + TLS  ·  sans-I/O  ·  Ratatui",17,t['sub'],mono=True)}
+    {label(28,45,"GITHUB  /  ORGANIZATION",17,t['rust'],700,True)}
+    {label(26,104,"MaxRust Labs",43,t['text'],800)}
+    <path d="M358 96l20-20m-18 0h18v18" stroke="{t['rust']}" stroke-width="3" fill="none" stroke-linecap="round"/>
+    {label(29,151,"Independent tools for MAX",17,t['sub'],mono=True)}
     <path d="M544 59v20m222-20v20M544 115v20m222-20v20" stroke="{t['sub']}" stroke-dasharray="4 3" stroke-width="2"/>
     {"".join(nodes)}
     </g>
     <g class="compact">
-      {label(32,76,"MAX / RUST SDK + TUI",29,t['rust'],650,True)}
-      {label(30,148,"max-rust",64,t['text'],800)}
+      {label(32,76,"GITHUB ORGANIZATION",29,t['rust'],650,True)}
+      {label(30,148,"MaxRust Labs",54,t['text'],800)}
       <g fill="none" stroke-width="4" stroke="{t['violet']}">
         <rect x="493" y="34" width="370" height="126" rx="16"/>
         <path d="M525 76l23 22-23 22m40 0h28" stroke="{t['rust']}"/>
       </g>
-      {label(622,110,"max-cli",38,t['text'],650,True)}
+      {label(622,110,"MAX",38,t['text'],650,True)}
     </g>"""
-    return frame(t, "max-rust · MAX SDK + TUI", 900, 194, content, "rust")
+    return frame(t, "MaxRust Labs · GitHub organization", 900, 194, content, "rust")
 
 
 # Small illustrations share the same 100 × 80 drawing area.

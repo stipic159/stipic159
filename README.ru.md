@@ -12,15 +12,15 @@
 
 Привет, я **Степан**. Мне интересно, как мессенджеры обмениваются данными. Разбираю их сетевые протоколы, пишу на Rust библиотеки и API-шлюзы. Ещё делаю приложения для терминала и Android.
 
-## Избранные проекты
-
 <p align="center">
-  <a href="https://github.com/stipic159/max-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-max-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/featured-max-rust-light.svg" /><img alt="max-rust · SDK и терминальный клиент для MAX" src="./assets/profile/featured-max-rust-dark.svg" width="100%" /></picture></a>
+  <a href="https://github.com/MaxRust-Labs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-max-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/featured-max-rust-light.svg" /><img alt="MaxRust Labs · Организация на GitHub" src="./assets/profile/featured-max-rust-dark.svg" width="100%" /></picture></a>
 </p>
 
-**[max-rust](https://github.com/stipic159/max-rust)** — неофициальный SDK для MAX. Через него можно читать чаты и отправлять сообщения из своего приложения или прямо из терминала. Ядро протокола отделено от сетевого кода, поэтому его можно использовать со своим транспортом.
+Я основал **[MaxRust Labs](https://github.com/MaxRust-Labs)**, где развиваю независимые инструменты для MAX. Сейчас работаю над SDK на Rust, терминальным клиентом и приложением MaxGram для Android. В планах — библиотека для Web MAX, API-сервер для самостоятельного развёртывания и SDK на шести языках.
 
-[Быстрый старт](https://github.com/stipic159/max-rust/blob/main/docs/README.md#быстрый-старт-за-60-секунд) · [Примеры на Rust](https://github.com/stipic159/max-rust/tree/main/crates/max-client/examples) · [Архитектура](https://github.com/stipic159/max-rust/blob/main/docs/architecture.md)
+[Все репозитории организации](https://github.com/MaxRust-Labs/repositories)
+
+## Другие проекты
 
 <p align="center">
   <a href="https://github.com/stipic159/awapi-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/awapi-server-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/awapi-server-light.svg" /><img alt="awapi-server" src="./assets/profile/cards/awapi-server-dark.svg" width="48.8%" /></picture></a>

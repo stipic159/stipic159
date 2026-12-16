@@ -12,15 +12,15 @@
 
 Hi, I’m **Stepan**. I like figuring out how messaging apps talk to their servers. I build Rust libraries and self-hosted API gateways for those protocols, plus apps for the terminal and Android.
 
-## Selected projects
-
 <p align="center">
-  <a href="https://github.com/stipic159/max-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-max-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/featured-max-rust-light.svg" /><img alt="max-rust · MAX SDK and terminal client" src="./assets/profile/featured-max-rust-dark.svg" width="100%" /></picture></a>
+  <a href="https://github.com/MaxRust-Labs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/featured-max-rust-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/featured-max-rust-light.svg" /><img alt="MaxRust Labs · GitHub organization" src="./assets/profile/featured-max-rust-dark.svg" width="100%" /></picture></a>
 </p>
 
-**[max-rust](https://github.com/stipic159/max-rust)** is an unofficial SDK for MAX. Read chats and send messages from your own app or from the terminal. The protocol core runs independently of the network layer, so you can plug in your own transport.
+I founded **[MaxRust Labs](https://github.com/MaxRust-Labs)** to build independent tools for MAX. I’m working on a Rust SDK, a terminal client, and MaxGram for Android. Next up are a Web MAX library, a self-hosted API server, and SDKs for six languages.
 
-[Quick start](https://github.com/stipic159/max-rust#60-second-quick-start) · [Rust examples](https://github.com/stipic159/max-rust/tree/main/crates/max-client/examples) · [Architecture](https://github.com/stipic159/max-rust/blob/main/docs/architecture.md)
+[Browse the organization’s repositories](https://github.com/MaxRust-Labs/repositories)
+
+## Other projects
 
 <p align="center">
   <a href="https://github.com/stipic159/awapi-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/awapi-server-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/awapi-server-light.svg" /><img alt="awapi-server" src="./assets/profile/cards/awapi-server-dark.svg" width="48.8%" /></picture></a>
