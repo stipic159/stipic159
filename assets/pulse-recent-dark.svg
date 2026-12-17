@@ -23,7 +23,7 @@
     <rect width="100%" height="100%" fill="#101623"/>
     <rect width="100%" height="100%" fill="url(#light)"/>
     <text x="24" y="37" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Recent pushes</text>
-    <text x="426" y="36" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#B0BED3">2026-12-16</text>
+    <text x="426" y="36" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#B0BED3">2026-12-17</text>
     <circle cx="30" cy="74" r="4" fill="#52D6FF"/>
     <text x="46" y="80" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#F1F5F9">treemusic</text>
     <text x="426" y="80" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#B0BED3">2026-12-16</text>
@@ -31,7 +31,7 @@
     <text x="46" y="118" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#F1F5F9">mashiro-android</text>
     <text x="426" y="118" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#B0BED3">2026-12-15</text>
     <circle cx="30" cy="150" r="4" fill="#52D6FF"/>
-    <text x="46" y="156" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#F1F5F9">max-rust</text>
+    <text x="46" y="156" text-anchor="start" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="17" font-weight="600" fill="#F1F5F9">buwashc</text>
     <text x="426" y="156" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="500" fill="#B0BED3">2026-12-13</text>
   </g>
   <rect x="1" y="1" width="448" height="185" rx="16" fill="none" stroke="#2A3850" stroke-width="1.5"/>

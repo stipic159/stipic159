@@ -23,30 +23,30 @@
     <rect width="100%" height="100%" fill="#FFFFFF"/>
     <rect width="100%" height="100%" fill="url(#light)"/>
     <text x="24" y="37" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#101B32">Languages by code size</text>
-    <rect x="24.00" y="55" width="169.77" height="10" fill="#F97316"/>
+    <rect x="24.00" y="55" width="129.68" height="10" fill="#F97316"/>
     <circle cx="29" cy="89" r="5" fill="#F97316"/>
     <text x="42" y="94" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Rust</text>
-    <text x="214" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">42.2%</text>
-    <rect x="193.77" y="55" width="73.50" height="10" fill="#42B883"/>
+    <text x="214" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">32.3%</text>
+    <rect x="153.68" y="55" width="86.19" height="10" fill="#42B883"/>
     <circle cx="239" cy="89" r="5" fill="#42B883"/>
     <text x="252" y="94" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Vue</text>
-    <text x="424" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">18.3%</text>
-    <rect x="267.27" y="55" width="67.51" height="10" fill="#FACC15"/>
+    <text x="424" y="94" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">21.4%</text>
+    <rect x="239.86" y="55" width="79.17" height="10" fill="#FACC15"/>
     <circle cx="29" cy="121" r="5" fill="#FACC15"/>
     <text x="42" y="126" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">JavaScript</text>
-    <text x="214" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">16.8%</text>
-    <rect x="334.78" y="55" width="40.66" height="10" fill="#38BDF8"/>
+    <text x="214" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">19.7%</text>
+    <rect x="319.03" y="55" width="47.68" height="10" fill="#38BDF8"/>
     <circle cx="239" cy="121" r="5" fill="#38BDF8"/>
     <text x="252" y="126" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">TypeScript</text>
-    <text x="424" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">10.1%</text>
-    <rect x="375.44" y="55" width="17.44" height="10" fill="#EC4899"/>
+    <text x="424" y="126" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">11.9%</text>
+    <rect x="366.71" y="55" width="20.46" height="10" fill="#EC4899"/>
     <circle cx="29" cy="153" r="5" fill="#EC4899"/>
     <text x="42" y="158" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">CSS</text>
-    <text x="214" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">4.3%</text>
-    <rect x="392.88" y="55" width="33.12" height="10" fill="#94A3B8"/>
+    <text x="214" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">5.1%</text>
+    <rect x="387.16" y="55" width="38.84" height="10" fill="#94A3B8"/>
     <circle cx="239" cy="153" r="5" fill="#94A3B8"/>
     <text x="252" y="158" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#101B32">Other</text>
-    <text x="424" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">8.2%</text>
+    <text x="424" y="158" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="500" fill="#435572">9.7%</text>
   </g>
   <rect x="1" y="1" width="448" height="185" rx="16" fill="none" stroke="#C7D3E5" stroke-width="1.5"/>
 </svg>
