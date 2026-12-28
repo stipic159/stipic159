@@ -187,6 +187,32 @@ def card(t, slug):
     return frame(t, f"{slug} · {stack}", 440, 122, content, key)
 
 
+def website(t):
+    content = f"""
+    <rect x="640" width="260" height="122" fill="url(#grid)"/>
+    <rect width="6" height="122" fill="{t['cyan']}"/>
+    <g class="wide">
+    {label(28,55,"stipic159.fun",34,t['text'],750)}
+    {label(29,91,"Personal website · Projects · Links",17,t['sub'],mono=True)}
+    <g transform="translate(768 21)" color="{t['cyan']}" stroke="currentColor" fill="none"
+       stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8" y="8" width="84" height="64" rx="8"/>
+      <path d="M8 24h84M48 16h34"/>
+      <circle cx="19" cy="16" r="2.8" fill="currentColor" stroke="none"/>
+      <circle cx="28" cy="16" r="2.8" fill="currentColor" stroke="none"/>
+      <circle cx="37" cy="16" r="2.8" fill="currentColor" stroke="none"/>
+      <path d="M21 39h24M21 49h30M21 59h18"/>
+      <path d="M61 57l18-18m-11 0h11v11"/>
+    </g>
+    </g>
+    <g class="compact">
+      {label(28,56,"stipic159.fun",46,t['text'],750)}
+      {label(29,97,"Personal website",28,t['cyan'],600,True)}
+      <path d="M808 82l44-44m-36 0h36v36" stroke="{t['cyan']}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>"""
+    return frame(t, "stipic159.fun · Personal website", 900, 122, content, "cyan")
+
+
 def write_svg(name, content):
     path = ASSETS / name
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -198,5 +224,6 @@ if __name__ == "__main__":
     for mode, theme in THEMES.items():
         write_svg(f"profile/hero-{mode}.svg", hero(theme))
         write_svg(f"profile/featured-max-rust-{mode}.svg", featured(theme))
+        write_svg(f"profile/cards/stipic159-fun-{mode}.svg", website(theme))
         for slug in PROJECTS:
             write_svg(f"profile/cards/{slug}-{mode}.svg", card(theme, slug))

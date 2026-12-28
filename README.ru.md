@@ -22,6 +22,12 @@
 
 [Архитектура SDK](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/architecture.md) и [тест на ответы, пришедшие в обратном порядке](https://github.com/MaxRust-Labs/max-rust/blob/2cd04e56c5e06cdc297607bb3ef90b3e72f09124/crates/max-client/tests/mock_client.rs#L123-L187). Тест использует транспорт в памяти, поэтому аккаунт MAX не нужен.
 
+## Сайт
+
+<p align="center">
+  <a href="https://stipic159.fun"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cards/stipic159-fun-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile/cards/stipic159-fun-light.svg" /><img alt="stipic159.fun · Личный сайт" src="./assets/profile/cards/stipic159-fun-dark.svg" width="100%" /></picture></a>
+</p>
+
 ## Другие проекты
 
 <p align="center">
