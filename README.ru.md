@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <strong>Русский</strong> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Почта</a>
+  <a href="./README.md">English</a> · <strong>Русский</strong> &nbsp;·&nbsp; <a href="https://stipic159.fun">stipic159.fun</a> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Почта</a>
 </p>
 
 Привет, я **Степан**. Мне интересно, как мессенджеры обмениваются данными. Разбираю их сетевые протоколы, пишу на Rust библиотеки и API-шлюзы. Ещё делаю приложения для терминала и Android.

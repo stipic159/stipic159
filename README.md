@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="./README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Email</a>
+  <strong>English</strong> · <a href="./README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="https://stipic159.fun">stipic159.fun</a> &nbsp;·&nbsp; <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp; <a href="mailto:stpogood@gmail.com">Email</a>
 </p>
 
 Hi, I’m **Stepan**. I like figuring out how messaging apps talk to their servers. I build Rust libraries and self-hosted API gateways for those protocols, plus apps for the terminal and Android.
