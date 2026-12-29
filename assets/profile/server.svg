@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 40 36" role="img" shape-rendering="crispEdges">
+  <title>AWAPI</title>
+  <path fill="#0a1a29" d="M7 3h24v2h2v22h-2v2H7v-2H5V5h2z"/>
+  <path fill="#447b82" d="M7 5h24v22H7z"/>
+  <path fill="#7ec6b6" d="M7 5h22v20H7z"/>
+  <path fill="#c4f1d0" d="M7 5h22v1H7zm0 1h1v18H7z"/>
+  <path fill="#1a3845" d="M9 8h19v4H9zm0 6h19v4H9zm0 6h19v4H9z"/>
+  <path fill="#071d2c" d="M9 8h19v1H9zm0 6h19v1H9zm0 6h19v1H9z"/>
+  <path fill="#fcaa5b" d="M10 9h2v2h-2zm0 12h2v2h-2zm13-6h1v2h-1z"/>
+  <path fill="#96f4ca" d="M10 15h2v2h-2zm13-6h1v2h-1zm2 0h1v2h-1zm0 6h1v2h-1zm0 6h1v2h-1z"/>
+  <path fill="#46747b" d="M14 10h5v1h-5zm0 6h5v1h-5zm0 6h5v1h-5z"/>
+  <path fill="#70cead" d="M0 16h4v1H0zm1-1h2v3H1zM18 29h2v2h12v2H6v-2h12z"/>
+  <path fill="#ffc16e" d="M17 30h4v4h-4zm-13 1h3v2H4zm27 0h3v2h-3z"/>
+  <path fill="#0c2532" d="M25 1h13v1h1v9h-1v1h-8v2h-3v-2h-2v-1h-1V2h1z"/>
+  <path fill="#fff0bd" d="M26 3h11v7h-7v1h-1v1h-1v-2h-2z"/>
+  <path fill="#233947" d="M28 6h1v1h-1zm3 0h1v1h-1zm3 0h1v1h-1z"/>
+</svg>

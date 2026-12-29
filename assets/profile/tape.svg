@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 40 36" role="img" shape-rendering="crispEdges">
+  <title>Mashiro</title>
+  <path fill="#081b28" d="M3 5h33v2h2v22h-2v2H3v-2H1V7h2z"/>
+  <path fill="#b6573c" d="M3 7h33v22H3z"/>
+  <path fill="#ff9957" d="M3 7h32v20H3z"/>
+  <path fill="#ffcc72" d="M3 7h32v1H3zm0 1h1v18H3z"/>
+  <path fill="#233541" d="M6 9h27v13H6z"/>
+  <path fill="#fff1cd" d="M7 10h25v9H7z"/>
+  <path fill="#f5894c" d="M7 14h25v1H7z"/>
+  <path fill="#75ceac" d="M7 19h25v2H7z"/>
+  <path fill="#132834" d="M9 11h3v2H9zm5 1h15v1H14zm-4 3h19v1h1v4h-1v1H10v-1H9v-4h1z"/>
+  <path fill="#d2c49d" d="M11 16h4v4h-4zm13 0h4v4h-4z"/>
+  <path fill="#122636" d="M12 17h2v2h-2zm13 0h2v2h-2z"/>
+  <path fill="#4a7473" d="M17 17h5v2h-5z"/>
+  <path fill="#9ad5b7" d="M20 17h2v2h-2z"/>
+  <path fill="#98432f" d="M10 24h19v2h1v2h1v1H8v-1h1v-2h1z"/>
+  <path fill="#e97846" d="M11 25h17v2h1v2H10v-2h1z"/>
+  <path fill="#152a34" d="M4 9h1v1H4zm30 0h1v1h-1zM4 25h2v2H4zm29 0h2v2h-2zm-21 2h2v2h-2zm13 0h2v2h-2z"/>
+  <path fill="#ffcf83" d="M10 24h19v1H10z"/>
+  <path fill="#70cfb1" d="M37 1h1v1h1v1h-1v1h-1V3h-1V2h1zM1 31h1v1h1v1H2v1H1v-1H0v-1h1z"/>
+</svg>
