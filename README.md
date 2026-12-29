@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://stipic159.fun"><strong>stipic159.fun</strong></a> &nbsp;·&nbsp;
-  <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp;
+  <a href="https://t.me/stipic159">Telegram</a> &nbsp;·&nbsp;
   <a href="mailto:stpogood@gmail.com">почта</a> &nbsp;·&nbsp;
   <a href="./README.en.md">English</a>
 </p>
@@ -19,7 +19,7 @@
 
 <a href="https://github.com/MaxRust-Labs"><img align="left" src="./assets/profile/terminal.svg" width="80" alt="MaxRust Labs"></a>
 **[MaxRust Labs](https://github.com/MaxRust-Labs)** &nbsp; `Rust` `Kotlin`<br>
-делаю [неофициальный SDK](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/README.md) для MAX и два клиента на его основе — [MaxCLI](https://github.com/MaxRust-Labs/max-cli/blob/main/README.ru.md) для терминала и [MaxGram](https://github.com/MaxRust-Labs/max-android/blob/main/README.ru.md) для Android.
+пишу [неофициальный SDK](https://github.com/MaxRust-Labs/max-rust/blob/main/docs/README.md) для мобильного протокола MAX. на его основе делаю два клиента — [MaxCLI](https://github.com/MaxRust-Labs/max-cli/blob/main/README.ru.md) для терминала и [MaxGram](https://github.com/MaxRust-Labs/max-android/blob/main/README.ru.md) для Android.
 
 <br clear="left">
 
@@ -31,7 +31,7 @@
 
 <a href="https://github.com/stipic159/awapi-server"><img align="left" src="./assets/profile/server.svg" width="80" alt="AWAPI"></a>
 **[AWAPI](https://github.com/stipic159/awapi-server)** &nbsp; `Rust` `REST API`<br>
-шлюз для нескольких аккаунтов WhatsApp. события приходят по WebSocket или через вебхуки. для Rust есть [awapi-client](https://github.com/stipic159/awapi-client).
+на одном сервере можно подключить несколько аккаунтов WhatsApp и получать события по WebSocket или через вебхуки. для работы с API из Rust я написал [awapi-client](https://github.com/stipic159/awapi-client).
 
 <br clear="left">
 

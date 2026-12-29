@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://stipic159.fun"><strong>stipic159.fun</strong></a> &nbsp;·&nbsp;
-  <a href="https://t.me/bot0n4k">Telegram</a> &nbsp;·&nbsp;
+  <a href="https://t.me/stipic159">Telegram</a> &nbsp;·&nbsp;
   <a href="mailto:stpogood@gmail.com">email</a> &nbsp;·&nbsp;
   <a href="./README.md">Русский</a>
 </p>
