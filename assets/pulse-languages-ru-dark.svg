@@ -3,27 +3,27 @@
   <rect x=".5" y=".5" width="419" height="163" rx="8" fill="#101e26" stroke="#263e46"/>
   <path fill="none" stroke="#7ee0c0" stroke-width="2.5" d="M25 21l-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/>
   <text x="50" y="33" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="650">языки по объёму кода</text>
-  <rect x="20.00" y="50" width="121.54" height="7" fill="#f39760"/>
+  <rect x="20.00" y="50" width="120.80" height="7" fill="#f39760"/>
   <rect x="20" y="74" width="9" height="9" fill="#f39760"/>
   <text x="37" y="84" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Rust</text>
-  <text x="199" y="84" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">32,0%</text>
-  <rect x="141.54" y="50" width="80.78" height="7" fill="#48bd98"/>
+  <text x="199" y="84" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">31,8%</text>
+  <rect x="140.80" y="50" width="80.29" height="7" fill="#48bd98"/>
   <rect x="221" y="74" width="9" height="9" fill="#48bd98"/>
   <text x="238" y="84" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Vue</text>
-  <text x="400" y="84" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">21,3%</text>
-  <rect x="222.32" y="50" width="74.20" height="7" fill="#f1c662"/>
+  <text x="400" y="84" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">21,1%</text>
+  <rect x="221.09" y="50" width="73.75" height="7" fill="#f1c662"/>
   <rect x="20" y="103" width="9" height="9" fill="#f1c662"/>
   <text x="37" y="113" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">JavaScript</text>
-  <text x="199" y="113" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">19,5%</text>
-  <rect x="296.52" y="50" width="46.75" height="7" fill="#70ade0"/>
+  <text x="199" y="113" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">19,4%</text>
+  <rect x="294.84" y="50" width="48.25" height="7" fill="#70ade0"/>
   <rect x="221" y="103" width="9" height="9" fill="#70ade0"/>
   <text x="238" y="113" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">TypeScript</text>
-  <text x="400" y="113" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">12,3%</text>
-  <rect x="343.27" y="50" width="19.94" height="7" fill="#b998df"/>
+  <text x="400" y="113" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">12,7%</text>
+  <rect x="343.09" y="50" width="20.08" height="7" fill="#b998df"/>
   <rect x="20" y="132" width="9" height="9" fill="#b998df"/>
   <text x="37" y="142" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">CSS</text>
-  <text x="199" y="142" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">5,2%</text>
-  <rect x="363.21" y="50" width="36.79" height="7" fill="#8299a5"/>
+  <text x="199" y="142" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">5,3%</text>
+  <rect x="363.17" y="50" width="36.83" height="7" fill="#8299a5"/>
   <rect x="221" y="132" width="9" height="9" fill="#8299a5"/>
   <text x="238" y="142" text-anchor="start" fill="#ebf6f2" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">прочее</text>
   <text x="400" y="142" text-anchor="end" fill="#abc6c8" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="400">9,7%</text>
